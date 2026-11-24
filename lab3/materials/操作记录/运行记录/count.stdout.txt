@@ -1,0 +1,16 @@
+  1701  public\app.js
+    26  public\index.html
+   560  public\style.css
+   153  src\auth.mjs
+   162  src\database.mjs
+    37  src\errors.mjs
+   335  src\events.mjs
+   220  src\operations.mjs
+   188  src\queries.mjs
+    43  src\security.mjs
+   266  src\server.mjs
+    97  src\support.mjs
+    96  src\system.mjs
+   254  src\trading.mjs
+  4138  total
+  3552  application JavaScript

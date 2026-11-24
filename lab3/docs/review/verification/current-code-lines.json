@@ -1,0 +1,64 @@
+{
+  "timestamp": "2026-11-18T03:43:50.793Z",
+  "method": "Approximate nonblank, non-comment-only lines in handwritten src and public files; JavaScript total excludes HTML and CSS. Comment detection is heuristic.",
+  "applicationJavaScript": 3542,
+  "total": 4128,
+  "files": [
+    {
+      "file": "public/app.js",
+      "lines": 1692
+    },
+    {
+      "file": "public/index.html",
+      "lines": 26
+    },
+    {
+      "file": "public/style.css",
+      "lines": 560
+    },
+    {
+      "file": "src/auth.mjs",
+      "lines": 153
+    },
+    {
+      "file": "src/database.mjs",
+      "lines": 162
+    },
+    {
+      "file": "src/errors.mjs",
+      "lines": 37
+    },
+    {
+      "file": "src/events.mjs",
+      "lines": 335
+    },
+    {
+      "file": "src/operations.mjs",
+      "lines": 220
+    },
+    {
+      "file": "src/queries.mjs",
+      "lines": 188
+    },
+    {
+      "file": "src/security.mjs",
+      "lines": 43
+    },
+    {
+      "file": "src/server.mjs",
+      "lines": 265
+    },
+    {
+      "file": "src/support.mjs",
+      "lines": 97
+    },
+    {
+      "file": "src/system.mjs",
+      "lines": 96
+    },
+    {
+      "file": "src/trading.mjs",
+      "lines": 254
+    }
+  ]
+}

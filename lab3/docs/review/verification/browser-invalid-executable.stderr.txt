@@ -1,0 +1,26 @@
+(node:31712) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+node:internal/child_process:285
+      const err = new ErrnoException(exitCode, syscall);
+                  ^
+
+Error: spawn C:\Users\LOCAL_USER\AppData\Local\Temp\lab3-tools-audit-6jJdj2\missing-browser.exe ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+    at onErrorNT (node:internal/child_process:483:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'spawn C:\\Users\\LOCAL_USER\\AppData\\Local\\Temp\\lab3-tools-audit-6jJdj2\\missing-browser.exe',
+  path: 'C:\\Users\\LOCAL_USER\\AppData\\Local\\Temp\\lab3-tools-audit-6jJdj2\\missing-browser.exe',
+  spawnargs: [
+    '--headless',
+    '--disable-gpu',
+    '--no-first-run',
+    '--no-default-browser-check',
+    '--remote-debugging-port=0',
+    '--user-data-dir=C:\\Users\\LOCAL_USER\\AppData\\Local\\Temp\\ticket-browser-FPRIvp',
+    'about:blank'
+  ]
+}
+
+Node.js v22.17.0

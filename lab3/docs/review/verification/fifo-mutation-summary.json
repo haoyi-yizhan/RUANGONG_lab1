@@ -1,0 +1,14 @@
+{
+  "isolated": "C:\\Users\\LOCAL_USER\\AppData\\Local\\Temp\\lab3-fifo-mutation-044vyO",
+  "change": "Only in temp copy: FIFO promotion ORDER BY changed to DESC",
+  "results": [
+    {
+      "name": "concurrent-fifo-mutated",
+      "status": 0
+    },
+    {
+      "name": "sequential-fifo-mutated",
+      "status": 1
+    }
+  ]
+}

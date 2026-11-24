@@ -1,0 +1,12 @@
+{
+  "fixtureOrders": 10000,
+  "concurrency": 20,
+  "queries": 100,
+  "passedWithin2Seconds": 100,
+  "failed": 0,
+  "p50Ms": 686.2261000000003,
+  "p95Ms": 962.3723,
+  "maxMs": 980.2497000000001,
+  "elapsedMs": 3448.1605,
+  "meetsRequirement": true
+}

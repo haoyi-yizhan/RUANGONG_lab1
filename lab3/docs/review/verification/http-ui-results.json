@@ -1,0 +1,73 @@
+{
+  "recordedAt": "2026-11-18T03:56:53.459Z",
+  "applicationData": "in-memory only",
+  "checks": [
+    {
+      "name": "HTTP role, origin, static allowlist",
+      "passed": true,
+      "statuses": {
+        "participantUsers": 403,
+        "crossOriginOrder": 403,
+        "privateSource": 404
+      }
+    },
+    {
+      "name": "invalid and oversized JSON rejected",
+      "passed": true,
+      "cases": [
+        {
+          "bytes": 2,
+          "status": 400,
+          "code": "INVALID_JSON"
+        },
+        {
+          "bytes": 4,
+          "status": 400,
+          "code": "INVALID_JSON"
+        },
+        {
+          "bytes": 270014,
+          "status": 413,
+          "code": "BODY_TOO_LARGE"
+        }
+      ]
+    },
+    {
+      "name": "search placeholder mismatch",
+      "reproduced": true,
+      "keywordMatches": 0,
+      "speakerMatches": 1
+    },
+    {
+      "name": "waitlist payment page never refreshes promoted result",
+      "reproduced": true,
+      "serverState": "issued",
+      "serverHasCode": true,
+      "pageState": "waiting",
+      "pageHasCode": false,
+      "pageStillSaysWaiting": true
+    },
+    {
+      "name": "events -> orders delayed response",
+      "passed": true,
+      "selectedPage": "orders",
+      "datasetPage": "orders",
+      "hasEventCards": false,
+      "hasOrdersTabs": true,
+      "text": "全部待支付候补中已出票已退款null独立审查单座演出已出票2026/11/28 11:56:53 · 审查礼堂 · 普通票 ¥100.00座位：普通票-0001 · 票码：Ot68MwlzJliaUM8wSthdJ68m退票试算：手续费 ¥20.00，预计退回 ¥80.00申请退票"
+    },
+    {
+      "name": "participant orders page includes literal null text",
+      "reproduced": true,
+      "hasNullTextNode": true
+    },
+    {
+      "name": "detail -> orders delayed response overwrites current page",
+      "reproduced": true,
+      "selectedPage": "orders",
+      "datasetPage": "orders",
+      "hasDetailBanner": true,
+      "hasOrdersTabs": false
+    }
+  ]
+}

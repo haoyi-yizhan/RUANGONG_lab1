@@ -1,0 +1,9 @@
+{
+  "packages": 86,
+  "notDev": [],
+  "missingIntegrity": [],
+  "registryHosts": [
+    "registry.npmjs.org"
+  ],
+  "rootMatches": true
+}

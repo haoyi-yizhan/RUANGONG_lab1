@@ -1,0 +1,125 @@
+{
+  "node": "v22.17.0",
+  "isolated": "C:\\Users\\LOCAL_USER\\AppData\\Local\\Temp\\lab3-tools-audit-6jJdj2",
+  "generatedAt": "2026-11-18T03:42:59.024Z",
+  "runs": [
+    {
+      "name": "acceptance",
+      "executable": "D:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "--test",
+        "--test-reporter=tap",
+        "tests/acceptance.test.mjs"
+      ],
+      "cwd": "C:\\Users\\LOCAL_USER\\AppData\\Local\\Temp\\lab3-tools-audit-6jJdj2",
+      "status": 0,
+      "signal": null,
+      "elapsedMs": 40172
+    },
+    {
+      "name": "check",
+      "executable": "D:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "scripts/check.mjs"
+      ],
+      "cwd": "C:\\Users\\LOCAL_USER\\AppData\\Local\\Temp\\lab3-tools-audit-6jJdj2",
+      "status": 0,
+      "signal": null,
+      "elapsedMs": 4806
+    },
+    {
+      "name": "lint",
+      "executable": "D:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "C:\\Users\\LOCAL_USER\\Desktop\\RUANGONG_lab3\\repo\\lab3\\node_modules\\eslint\\bin\\eslint.js",
+        "src",
+        "scripts",
+        "tests",
+        "public/app.js",
+        "eslint.config.mjs",
+        "--max-warnings",
+        "0"
+      ],
+      "cwd": "C:\\Users\\LOCAL_USER\\Desktop\\RUANGONG_lab3\\repo\\lab3",
+      "status": 0,
+      "signal": null,
+      "elapsedMs": 3180
+    },
+    {
+      "name": "format",
+      "executable": "D:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "C:\\Users\\LOCAL_USER\\Desktop\\RUANGONG_lab3\\repo\\lab3\\node_modules\\prettier\\bin\\prettier.cjs",
+        "--check",
+        "src/**/*.mjs",
+        "scripts/**/*.mjs",
+        "tests/**/*.mjs",
+        "public/*.{js,html,css}",
+        "eslint.config.mjs",
+        ".prettierrc.json",
+        "package.json"
+      ],
+      "cwd": "C:\\Users\\LOCAL_USER\\Desktop\\RUANGONG_lab3\\repo\\lab3",
+      "status": 0,
+      "signal": null,
+      "elapsedMs": 3322
+    },
+    {
+      "name": "count",
+      "executable": "D:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "scripts/count-lines.mjs"
+      ],
+      "cwd": "C:\\Users\\LOCAL_USER\\AppData\\Local\\Temp\\lab3-tools-audit-6jJdj2",
+      "status": 0,
+      "signal": null,
+      "elapsedMs": 301
+    },
+    {
+      "name": "build",
+      "executable": "D:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "scripts/build.mjs"
+      ],
+      "cwd": "C:\\Users\\LOCAL_USER\\AppData\\Local\\Temp\\lab3-tools-audit-6jJdj2",
+      "status": 0,
+      "signal": null,
+      "elapsedMs": 4080
+    },
+    {
+      "name": "benchmark",
+      "executable": "D:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "scripts/benchmark.mjs"
+      ],
+      "cwd": "C:\\Users\\LOCAL_USER\\AppData\\Local\\Temp\\lab3-tools-audit-6jJdj2",
+      "status": 0,
+      "signal": null,
+      "elapsedMs": 3346
+    },
+    {
+      "name": "browser",
+      "executable": "D:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "scripts/browser-smoke.mjs"
+      ],
+      "cwd": "C:\\Users\\LOCAL_USER\\AppData\\Local\\Temp\\lab3-tools-audit-6jJdj2",
+      "status": 0,
+      "signal": null,
+      "elapsedMs": 10174
+    },
+    {
+      "name": "browser-invalid-executable",
+      "executable": "D:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "scripts/browser-smoke.mjs"
+      ],
+      "cwd": "C:\\Users\\LOCAL_USER\\AppData\\Local\\Temp\\lab3-tools-audit-6jJdj2",
+      "status": 1,
+      "signal": null,
+      "elapsedMs": 1341
+    }
+  ],
+  "buildIncludesLauncher": false,
+  "invalidBrowserTimedOut": false
+}

@@ -1,0 +1,55 @@
+﻿{
+  "node": "v22.17.0",
+  "baseCommit": "fc91f1c974c5e322b45d2c811892ac8007d5fe72",
+  "results": [
+    {
+      "probe": "B1-prepaid-waitlist-reschedule",
+      "expectedUnderREQ010": 10000,
+      "actualRefundCents": 8000,
+      "deductedCents": 2000,
+      "note": "Waiting customer prepaid before approval and later received the changed event ticket; whether REQ010 includes this customer needs explicit decision."
+    },
+    {
+      "probe": "B1b-pending-then-pay-after-reschedule",
+      "fullRefund": false,
+      "changeNotificationReceived": false,
+      "note": "Pending means unpaid at approval; REQ010 does not unambiguously give this customer the pre-change paid buyer rights. Explicitly decide whether payment must reconfirm changed terms."
+    },
+    {
+      "probe": "B2-order-filter-denial-audit",
+      "result": "FORBIDDEN",
+      "newAccessDeniedAuditRows": 0
+    },
+    {
+      "probe": "B3-rejected-change-event-audit",
+      "eventConclusionFound": false,
+      "reviewConclusionFound": true,
+      "note": "The submit_change event record carries reviewId, but the API does not join that review conclusion into event audit results."
+    },
+    {
+      "probe": "B5-availability-location-same-session",
+      "actualMatches": 1,
+      "matchingLocationRemaining": 0,
+      "otherLocationRemaining": 1,
+      "note": "The query combines location match on Hall A with stock on Hall B; availability is an extra UI filter rather than an explicit REQ005 field."
+    },
+    {
+      "probe": "B6-admin-user-projection",
+      "adminReturnedFields": [
+        "id",
+        "phone",
+        "role",
+        "name",
+        "verified",
+        "banned"
+      ],
+      "note": "No identity number in listUsers. Treat administrative full-data interpretation as requirement clarification, not a password disclosure recommendation."
+    },
+    {
+      "probe": "B4-null-tier-input",
+      "expectedStatus": 400,
+      "actualStatus": 500,
+      "error": "INTERNAL_ERROR"
+    }
+  ]
+}

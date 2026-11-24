@@ -1,0 +1,51 @@
+{
+  "node": "v22.17.0",
+  "executedAt": "2026-11-18T03:56:52.645Z",
+  "results": [
+    {
+      "name": "实名拒绝同时保持订单、支付和队列不变",
+      "result": "PASS",
+      "observed": {
+        "rejectedRequests": 2,
+        "orders": 0
+      }
+    },
+    {
+      "name": "一席购退与候补递补保持库存、座位、金额一致",
+      "result": "PASS",
+      "observed": {
+        "refundCents": 8001,
+        "promotedState": "issued",
+        "remaining": 0
+      }
+    },
+    {
+      "name": "退款写入后通知失败时整笔回滚",
+      "result": "PASS",
+      "observed": {
+        "state": "issued",
+        "refundCents": 0,
+        "refundRows": 0,
+        "committedRefundAudits": 0
+      }
+    },
+    {
+      "name": "错误证件拒绝留记录，正确检票到结束保持座位占用",
+      "result": "PASS",
+      "observed": {
+        "deniedAttemptRecorded": true,
+        "finalState": "redeemed",
+        "remaining": 0
+      }
+    },
+    {
+      "name": "超时关闭后付款不得写入支付记录",
+      "result": "PASS",
+      "observed": {
+        "finalState": "closed",
+        "payments": 0,
+        "remaining": 1
+      }
+    }
+  ]
+}

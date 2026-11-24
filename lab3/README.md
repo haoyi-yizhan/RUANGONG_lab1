@@ -76,3 +76,7 @@ powershell -ExecutionPolicy Bypass -File scripts/package.ps1 -StudentId 你的�
 ```
 
 截止时间：**2026 年 11 月 29 日 23:59，北京时间**。提交前核对身份、独立报告 PDF、UML 源码和图片、代码与远程管理展示。
+
+## 报告补充材料
+
+完整操作流程PDF（109张实际截图）、运行记录与代码学习材料统一见 [materials/README.md](materials/README.md)。UI对照、代码风格检查和审查材料仍在docs目录。各材料的日期、基线与隐私范围见材料入口说明。
