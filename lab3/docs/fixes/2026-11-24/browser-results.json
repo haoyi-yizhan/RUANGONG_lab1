@@ -1,0 +1,38 @@
+{
+  "browser": "Microsoft Edge headless",
+  "passed": true,
+  "screens": [
+    "login",
+    "verify",
+    "events",
+    "detail",
+    "payment",
+    "orders",
+    "organizer",
+    "admin",
+    "checkin",
+    "statistics"
+  ],
+  "interactiveChecks": [
+    "login",
+    "unverified buyer routed to verification with no order",
+    "forged verification rejected by API",
+    "identity verification",
+    "event filtering",
+    "search hint matches title/theme search and separate speaker filter",
+    "participant orders contain no literal null or admin filters",
+    "admin orders retain filters and contain no literal null",
+    "ticket selection",
+    "create order",
+    "payment countdown",
+    "payment and issuance",
+    "order filtering and 80 yuan refund",
+    "organizer application",
+    "admin approval and checkin window",
+    "checker ticket and identity verification",
+    "six statistics cards and export link",
+    "mobile layout without horizontal overflow"
+  ],
+  "runtimeErrors": [],
+  "completedAt": "2026-11-24T07:10:20.416Z"
+}

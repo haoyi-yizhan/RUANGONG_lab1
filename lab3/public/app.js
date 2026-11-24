@@ -764,7 +764,7 @@ async function eventsPage() {
   const form = el(
     'form',
     { class: 'filters' },
-    field('搜索', 'keyword', 'search', { placeholder: '搜索演出、主讲人或主题' }),
+    field('搜索', 'keyword', 'search', { placeholder: '搜索演出标题或主题' }),
     field('开始日期', 'from', 'date'),
     field('结束日期', 'to', 'date'),
     field('地点', 'location', 'text'),
@@ -1177,7 +1177,7 @@ async function ordersPage() {
   submitForm(filters, load);
   drawTabs();
   state.refresh = load;
-  content.replaceChildren(tabs, state.user.role === 'admin' ? panel(filters) : null, list);
+  content.replaceChildren(tabs, ...(state.user.role === 'admin' ? [panel(filters)] : []), list);
   await load();
 }
 function orderAction(id, action, body) {

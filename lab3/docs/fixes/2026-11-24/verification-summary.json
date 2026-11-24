@@ -1,0 +1,39 @@
+{
+  "date": "2026-11-24",
+  "timezone": "Asia/Shanghai",
+  "scope": [
+    "UI-03 search hint",
+    "UI-04 literal null",
+    "T-02 missing build launcher"
+  ],
+  "node": "v22.17.0",
+  "nodeTests": {
+    "total": 33,
+    "passed": 33,
+    "failed": 0,
+    "newNodeTestsThisRound": 0
+  },
+  "syntax": {
+    "javascriptFiles": 22,
+    "failures": 0
+  },
+  "eslint": {
+    "exitCode": 0
+  },
+  "prettier": {
+    "exitCode": 0
+  },
+  "browser": {
+    "passed": true,
+    "runtimeErrors": [],
+    "interactiveChecks": 18
+  },
+  "launcher": {
+    "passed": true,
+    "starts": 2,
+    "httpHomepage": 200,
+    "participantLogin": 200,
+    "databaseIsolated": true
+  },
+  "note": "Summary of actual tool runs. Existing evidence and manual demonstration data were not overwritten; no benchmark was rerun."
+}

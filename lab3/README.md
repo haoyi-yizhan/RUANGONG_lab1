@@ -57,7 +57,7 @@
 | 实际浏览器操作及截图 | `npm run test:browser` |
 | 校验并构建独立运行目录 | `npm run build` |
 
-JavaScript 由 Node.js 直接执行，构建进行语法检查、复制运行文件，输出到 `dist/ticketing-时间戳/`，其中执行 `node src/server.mjs` 即可运行。每次保留旧构建。SQLite 的 ExperimentalWarning 是 Node 22 内置 API 提示，不是失败。`check` 为基础检查，`lint` 与 `format:check` 才是正式静态及格式检查；规则、首次结果和修正后结果见 `docs/代码风格检查.md` 与 `evidence/style/`。
+JavaScript 由 Node.js 直接执行，构建进行语法检查、复制运行文件，输出到 `dist/ticketing-时间戳/`，其中双击 `启动系统.cmd` 或执行 `node src/server.mjs` 即可运行。每次保留旧构建。SQLite 的 ExperimentalWarning 是 Node 22 内置 API 提示，不是失败。`check` 为基础检查，`lint` 与 `format:check` 才是正式静态及格式检查；规则、首次结果和修正后结果见 `docs/代码风格检查.md` 与 `evidence/style/`。
 
 浏览器测试隐藏运行本机 Edge/Chrome，可用 `CHROME_PATH` 指定浏览器，截图在 `artifacts/`；正式运行证据在 `evidence/`。测试采用独立内存库或临时库，不影响正常运行数据。
 
@@ -80,3 +80,5 @@ powershell -ExecutionPolicy Bypass -File scripts/package.ps1 -StudentId 你的�
 ## 报告补充材料
 
 完整操作流程PDF（109张实际截图）、运行记录与代码学习材料统一见 [materials/README.md](materials/README.md)。UI对照、代码风格检查和审查材料仍在docs目录。各材料的日期、基线与隐私范围见材料入口说明。
+
+最新局部修复与验证见 [2026年11月24日三项小修记录](docs/fixes/2026-11-24/README.md)，旧操作截图和历史审查结论按原日期保留。

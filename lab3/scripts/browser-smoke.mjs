@@ -205,6 +205,29 @@ try {
   await snap('ui-02-verify.png');
   await nav('events');
   await page('events');
+  assert.equal(
+    await evaluate("document.querySelector('[name=keyword]').placeholder"),
+    '搜索演出标题或主题',
+  );
+  for (const [name, value, found] of [
+    ['keyword', '浏览器检票演示', true],
+    ['keyword', '现场演出', true],
+    ['keyword', '校园乐队', false],
+    ['speaker', '校园乐队', true],
+  ]) {
+    await fill('keyword', '');
+    await fill('speaker', '');
+    await fill(name, value);
+    await evaluate('state.refresh()');
+    assert.equal(
+      await evaluate(
+        "[...document.querySelectorAll('#content .card')].some(card => card.textContent.includes('浏览器检票演示'))",
+      ),
+      found,
+    );
+  }
+  await screenshot('fix-search.png');
+  await fill('speaker', '');
   await fill('keyword', '校园秋日音乐会');
   await submit('#content form');
   await until("document.querySelector('#content').textContent.includes('校园秋日音乐会')");
@@ -253,6 +276,14 @@ try {
   await click('查看我的订单');
   await page('orders');
   await until("document.querySelector('#content').textContent.includes('申请退票')");
+  assert.equal(
+    await evaluate(
+      "[...content.childNodes].some(node => node.nodeType === Node.TEXT_NODE && node.textContent === 'null')",
+    ),
+    false,
+  );
+  assert.equal(await evaluate("Boolean(content.querySelector('[name=userId]'))"), false);
+  await screenshot('fix-participant-orders.png');
   await click('已出票');
   await snap('ui-06-orders.png');
   await click('申请退票');
@@ -299,6 +330,21 @@ try {
   await page('reviews');
   await until("document.querySelector('#content').textContent.includes('浏览器申请演出')");
   await snap('ui-08-admin.png');
+  await nav('orders');
+  await page('orders');
+  await until("Boolean(document.querySelector('#content [name=userId]'))");
+  await evaluate('state.refresh()');
+  assert.equal(
+    await evaluate(
+      "[...content.childNodes].some(node => node.nodeType === Node.TEXT_NODE && node.textContent === 'null')",
+    ),
+    false,
+  );
+  assert.equal(await evaluate("Boolean(content.querySelector('[name=id]'))"), true);
+  await screenshot('fix-admin-orders.png');
+  await nav('reviews');
+  await page('reviews');
+  await until("document.querySelector('#content').textContent.includes('浏览器申请演出')");
   await evaluate(
     "[...document.querySelectorAll('.panel')].find(p=>p.textContent.includes('浏览器申请演出')).querySelector('button').click()",
   );
@@ -363,6 +409,9 @@ try {
       'forged verification rejected by API',
       'identity verification',
       'event filtering',
+      'search hint matches title/theme search and separate speaker filter',
+      'participant orders contain no literal null or admin filters',
+      'admin orders retain filters and contain no literal null',
       'ticket selection',
       'create order',
       'payment countdown',

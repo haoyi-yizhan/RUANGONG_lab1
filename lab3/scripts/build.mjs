@@ -22,6 +22,7 @@ for (const name of [
   '.prettierrc.json',
   '.prettierignore',
   'README.md',
+  '启动系统.cmd',
 ]) {
   const source = join(root, name);
   if (existsSync(source)) {
