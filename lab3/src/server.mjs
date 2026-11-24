@@ -58,6 +58,7 @@ export function createApplication({ system, publicDirectory = join(root, 'public
     response.setHeader('Referrer-Policy', 'same-origin');
     response.setHeader('X-Frame-Options', 'DENY');
     response.setHeader('Cache-Control', 'no-store');
+    response.setHeader('X-Ticketing-Time', String(system.now()));
     response.setHeader(
       'Content-Security-Policy',
       "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",

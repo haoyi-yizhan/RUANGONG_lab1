@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const result = spawnSync(
   process.execPath,
-  ['--test', '--test-reporter=tap', 'tests/acceptance.test.mjs'],
+  ['--test', '--test-reporter=tap', 'tests/acceptance.test.mjs', 'tests/payment-clock.test.mjs'],
   {
     cwd: root,
     encoding: 'utf8',

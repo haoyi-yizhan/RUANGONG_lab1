@@ -1,6 +1,10 @@
 'use strict';
 
 const state = { user: null, page: 'events', events: [], orders: [], refresh: null };
+let serverClock = null;
+function serverNow() {
+  return serverClock ? serverClock.time + performance.now() - serverClock.receivedAt : Date.now();
+}
 const content = document.querySelector('#content');
 const navigation = document.querySelector('#navigation');
 const dialog = document.querySelector('#dialog');
@@ -144,6 +148,11 @@ async function api(path, options = {}) {
     headers: { 'Content-Type': 'application/json', ...options.headers },
     body: options.body === undefined ? undefined : JSON.stringify(options.body),
   });
+  const serverTimeHeader = response.headers.get('X-Ticketing-Time');
+  const serverTime = Number(serverTimeHeader);
+  if (serverTimeHeader !== null && Number.isFinite(serverTime)) {
+    serverClock = { time: serverTime, receivedAt: performance.now() };
+  }
   let result;
   try {
     result = await response.json();
@@ -965,7 +974,7 @@ async function paymentPage() {
       countdown.textContent = `订单状态：${orderLabel(order.state)}`;
       return;
     }
-    const seconds = Math.max(0, Math.ceil((new Date(order.paymentDeadline) - Date.now()) / 1000));
+    const seconds = Math.max(0, Math.ceil((new Date(order.paymentDeadline) - serverNow()) / 1000));
     countdown.textContent = `请在 ${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')} 内完成支付；超时订单自动关闭，名额退回余票池`;
     if (seconds === 0) {
       content.querySelectorAll('[data-payment-action]').forEach((control) => {
@@ -1017,7 +1026,7 @@ async function paymentPage() {
   const failButton = button('模拟支付失败', () => run(() => pay(false)), 'secondary');
   payButton.dataset.paymentAction = 'pay';
   failButton.dataset.paymentAction = 'fail';
-  if (order.state === 'pending' && Date.now() >= new Date(order.paymentDeadline).getTime()) {
+  if (order.state === 'pending' && serverNow() >= new Date(order.paymentDeadline).getTime()) {
     payButton.disabled = true;
     failButton.disabled = true;
   }
@@ -1038,7 +1047,7 @@ async function paymentPage() {
   );
   state.refresh = async () => {
     updateCountdown();
-    if (order.state === 'pending' && Date.now() >= new Date(order.paymentDeadline).getTime()) {
+    if (order.state === 'pending' && serverNow() >= new Date(order.paymentDeadline).getTime()) {
       const orders = await api('/api/orders');
       state.paymentOrder = orders.find((item) => item.id === order.id) || order;
       await render();

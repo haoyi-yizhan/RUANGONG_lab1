@@ -1,0 +1,24 @@
+TAP version 13
+# (node:30688) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: payment countdown follows server time with client skew -12 hours
+ok 1 - payment countdown follows server time with client skew -12 hours
+  ---
+  duration_ms: 870.4916
+  type: 'test'
+  ...
+# Subtest: payment countdown follows server time with client skew 12 hours
+ok 2 - payment countdown follows server time with client skew 12 hours
+  ---
+  duration_ms: 803.6893
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1891.0607
