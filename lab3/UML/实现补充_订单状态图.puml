@@ -1,23 +1,57 @@
 @startuml
-skinparam defaultFontName Microsoft YaHei
+left to right direction
+skinparam backgroundColor #FFFFFF
+skinparam defaultFontName "Microsoft YaHei"
+skinparam defaultFontSize 15
 skinparam shadowing false
-title 实验三实现补充：订单状态
-[*] --> 待支付 : 有余票下单
-[*] --> 候补中 : 售罄预付并入队
-待支付 --> 已出票 : 180秒内支付成功
-待支付 --> 已关闭 : 超时或活动取消
-候补中 --> 已出票 : 截止前按序递补
-候补中 --> 已退款 : 退出/截止/取消
-已出票 --> 已取消 : 阶梯退票
-已出票 --> 已签到 : 核验通过
-已出票 --> 已缺席 : 结束未到场
-已出票 --> 已退款 : 改期选择退款/取消
-已签到 --> 已核销 : 演出结束
-已签到 --> 已出票 : 获批改期撤销旧签到
-已签到 --> 已退款 : 活动取消全退
+skinparam dpi 180
+skinparam ArrowColor #4B5563
+skinparam ArrowFontSize 13
+skinparam BorderColor #7C8AA0
+skinparam TitleFontSize 19
+skinparam TitleFontColor #334155
+skinparam NoteBackgroundColor #FBF9F1
+skinparam NoteBorderColor #D8D2BE
+skinparam stateBackgroundColor #F2F5F9
+skinparam stateBorderColor #7C8AA0
+skinparam nodesep 30
+skinparam ranksep 55
+
+title 活动票务与报名系统 · 状态图（订单，实验三实现补充）
+
+state 已关闭 #FBF9F1
+state 已取消 #FBF9F1
+state 已缺席 #FBF9F1
+state 已退款 #FBF9F1
+state 已核销 #FBF9F1
+
+' ltr 模式方向提示旋转 90°：-down- 实际向右，-left- 实际向上
+[*] -down-> 待支付 : 有余票下单
+[*] --> 候补中 : 提交候补并预付全款
+
+待支付 -left-> 已关闭 : 超时未支付或活动取消
+
+待支付 -down-> 已出票 : 3 分钟内支付成功
+候补中 -down-> 已出票 : 截止前按序递补
+
+已出票 --> 已取消 : 距开演不少于 3 天退票
+已出票 -down-> 已签到 : 检票核销通过
+已出票 --> 已缺席 : 演出结束仍未检票
+候补中 -down-> 已退款 : 主动退出、截止未递补或活动取消
+已出票 -right-> 已退款 : 活动取消或改期后选择退款
+
+已签到 -down-> 已核销 : 演出结束
+已签到 -up-> 已出票 : 获批改期：撤销旧签到、保留座位
+已签到 -down-> 已退款 : 活动取消全额退款
+
 已关闭 --> [*]
 已取消 --> [*]
+已缺席 --> [*]
 已退款 --> [*]
 已核销 --> [*]
-已缺席 --> [*]
+
+legend right
+  米色框 = 终态：不可再转换
+  补充：已签到后的改期与取消路径；明确恰好 3 天可退
+endlegend
 @enduml
