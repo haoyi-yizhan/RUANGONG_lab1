@@ -37,13 +37,24 @@ if digest != ARCHIVE_SHA256:
     raise SystemExit('Solver archive checksum mismatch; no extraction performed. Remove the incomplete archive and retry.')
 
 solver = tools / 'z3-4.6.0-x64-win/bin/z3.exe'
+# The official release includes its Visual C++ 2012 and OpenMP runtime DLLs.
+# A hosted runner need not have them installed globally; keep them beside z3.exe.
+runtime_files = ['z3.exe', 'libz3.dll', 'msvcp110.dll', 'msvcr110.dll', 'vcomp110.dll']
 with zipfile.ZipFile(archive) as release:
-    for name in ['z3-4.6.0-x64-win/bin/z3.exe', 'z3-4.6.0-x64-win/bin/libz3.dll']:
+    for filename in runtime_files:
+        name = 'z3-4.6.0-x64-win/bin/' + filename
         target = (tools / name).resolve()
         if not target.is_relative_to(tools.resolve()):
             raise SystemExit('Invalid extraction path')
         release.extract(name, tools)
-version = subprocess.check_output([str(solver), '-version'], text=True).strip()
+try:
+    version = subprocess.check_output([str(solver), '-version'], text=True).strip()
+except subprocess.CalledProcessError as error:
+    status = error.returncode & 0xFFFFFFFF
+    raise SystemExit(
+        f'Z3 startup failed: Windows status 0x{status:08X}. '
+        'Check the runtime DLLs beside z3.exe; no verification has run.'
+    ) from error
 if not version.startswith('Z3 version 4.6.0'):
     raise SystemExit('Unexpected solver version')
 
@@ -60,4 +71,5 @@ if 'lab4: normalize solver CRLF only' not in text:
         raise SystemExit('Unexpected esverify parser layout; patch not applied')
     utility.write_text(text.replace(anchor, anchor + patch, 1), encoding='utf-8')
 print(version)
+print('Bundled runtime DLLs extracted beside z3.exe: msvcp110.dll, msvcr110.dll, vcomp110.dll.')
 print('esverify 0.26.6 ready; local solving; checksum verified; CRLF parser compatibility applied.')

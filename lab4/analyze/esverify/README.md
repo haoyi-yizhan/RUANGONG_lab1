@@ -13,6 +13,8 @@ npm.cmd run formal
 
 setup脚本下载官方Windows x64求解器、核对固定SHA-256，再对esverify输出解析器做CRLF兼容处理；该修改不改变验证规则。下载地址及摘要均在脚本内。重新npm ci后应重新setup。临时二进制在忽略的 `.tools/`，不提交。
 
+2026年12月7日首次线上运行在求解器启动时报0xC0000135（缺失DLL），尚未执行验证。初版脚本遗漏了官方包内的Visual C++ 2012/OpenMP运行库，本地系统已有这些库而掩盖问题。修正后同时提取z3.exe、libz3.dll、msvcp110.dll、msvcr110.dll、vcomp110.dll，并将运行库放在可执行文件旁；无需安装全局运行库。修正是否解决线上问题仍需新提交的实际Actions运行确认。
+
 ## 源码对应与规约
 
 提取真实方法，改成独立函数；this.now()改显式now参数；DAY换同值毫秒常量；移除仅用于显示的reason；Math.floor改Math.trunc。被截断的金额表达式在前置条件内始终非负，floor与trunc相等。没有更改运行项目的原方法。
