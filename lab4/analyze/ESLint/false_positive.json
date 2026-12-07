@@ -1,0 +1,35 @@
+[
+  {
+    "id": "ES-FP2",
+    "CWE": "N/A",
+    "name": "no-irregular-whitespace",
+    "File": "lab3/public/app.js",
+    "Line": 898,
+    "At": "Irregular whitespace not allowed.",
+    "evidence": "analyze/ESLint/recommended-first-scan.json",
+    "adjudication": "中文界面模板字符串中的排版空白，不影响执行；这是相对于“运行缺陷”的误报，按原规则语法定义告警本身正确。通过skipTemplates配置表达项目口径。",
+    "scope": "baseline"
+  },
+  {
+    "id": "ES-FP3",
+    "CWE": "N/A",
+    "name": "no-irregular-whitespace",
+    "File": "lab3/public/app.js",
+    "Line": 1495,
+    "At": "Irregular whitespace not allowed.",
+    "evidence": "analyze/ESLint/recommended-first-scan.json",
+    "adjudication": "中文界面模板字符串中的排版空白，不影响执行；这是相对于“运行缺陷”的误报，按原规则语法定义告警本身正确。通过skipTemplates配置表达项目口径。",
+    "scope": "baseline"
+  },
+  {
+    "id": "ES-FP4",
+    "CWE": "N/A",
+    "name": "no-irregular-whitespace",
+    "File": "lab3/public/app.js",
+    "Line": 1495,
+    "At": "Irregular whitespace not allowed.",
+    "evidence": "analyze/ESLint/recommended-first-scan.json",
+    "adjudication": "中文界面模板字符串中的排版空白，不影响执行；这是相对于“运行缺陷”的误报，按原规则语法定义告警本身正确。通过skipTemplates配置表达项目口径。",
+    "scope": "baseline"
+  }
+]

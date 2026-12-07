@@ -12,6 +12,8 @@ export default [
     languageOptions: { ecmaVersion: 2022, sourceType: 'module' },
     plugins: { '@stylistic': stylistic },
     rules: {
+      ...js.configs.recommended.rules,
+      'no-irregular-whitespace': ['error', { skipStrings: true, skipTemplates: true }],
       eqeqeq: ['error', 'smart'],
       curly: ['error', 'all'],
       'no-var': 'error',

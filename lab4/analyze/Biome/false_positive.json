@@ -1,0 +1,16 @@
+[
+  {
+    "id": "constant-program-eval",
+    "CWE": "CWE-95",
+    "name": "lint/security/noGlobalEval",
+    "File": "lab4/analyze/Biome/fixtures/constant-program-eval.js.txt",
+    "Line": 2,
+    "At": "return eval(\"2 + 2\");",
+    "scope": "isolated deliberate fixture",
+    "toolMessage": "Do not use eval().",
+    "evidence": "analyze/Biome/constant-program-eval.json",
+    "runtimeAssertion": "assert.equal(context.constantCalculation(), 4); // no user-controlled data flow",
+    "runtimeReplayPassed": true,
+    "adjudication": "工具正确识别eval规则；此夹具仅执行固定常量，无用户输入注入，故不能据此确认代码注入漏洞。相对安全漏洞目标属非缺陷告警。"
+  }
+]

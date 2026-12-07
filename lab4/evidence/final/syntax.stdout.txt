@@ -1,0 +1,1 @@
+Checked 22 JavaScript files: syntax, no tabs, no trailing whitespace. Failures: 0

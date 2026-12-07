@@ -1,0 +1,21 @@
+{
+  "tool": "fast-check",
+  "version": "4.11.0",
+  "seed": 20261206,
+  "requestedRuns": 1000,
+  "numRuns": 1,
+  "numShrinks": 0,
+  "failed": true,
+  "counterexample": [
+    [
+      null
+    ]
+  ],
+  "counterexamplePath": "0",
+  "error": "TypeError: Cannot read properties of null (reading 'name')\n    at file:///WORKSPACE/repo/RUANGONG_lab1/lab4/analyze/baseline/src/events.mjs:22:28\n    at Array.map (<anonymous>)\n    at sessionInput (file:///WORKSPACE/repo/RUANGONG_lab1/lab4/analyze/baseline/src/events.mjs:21:29)\n    at file:///WORKSPACE/repo/RUANGONG_lab1/lab4/analyze/baseline/src/events.mjs:44:50\n    at Array.map (<anonymous>)\n    at TicketingSystem.validateEvent (file:///WORKSPACE/repo/RUANGONG_lab1/lab4/analyze/baseline/src/events.mjs:44:37)\n    at TicketingSystem.createEvent (file:///WORKSPACE/repo/RUANGONG_lab1/lab4/analyze/baseline/src/events.mjs:87:24)\n    at file:///WORKSPACE/repo/RUANGONG_lab1/lab4/scripts/fuzz.mjs:23:7\n    at Property.predicate (file:///WORKSPACE/repo/RUANGONG_lab1/lab4/node_modules/fast-check/lib/fast-check.js:1379:99)\n    at Property.run (file:///WORKSPACE/repo/RUANGONG_lab1/lab4/node_modules/fast-check/lib/fast-check.js:1348:24)",
+  "scope": "Direct createEvent API; unexpected exception is the crash oracle. HTTP catches it as 500, process need not terminate.",
+  "refundProperty": {
+    "failed": false,
+    "numRuns": 2000
+  }
+}

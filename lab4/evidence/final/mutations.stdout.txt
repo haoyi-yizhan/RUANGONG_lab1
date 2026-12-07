@@ -1,0 +1,50 @@
+[
+  {
+    "name": "null-dereference",
+    "file": "lab3/src/events.mjs",
+    "before": "text(tier.name,",
+    "after": "text(null.name,",
+    "reproduced": true,
+    "observed": "TypeError on otherwise valid event"
+  },
+  {
+    "name": "undefined-name",
+    "file": "lab3/src/queries.mjs",
+    "before": "return tier.capacity - occupied;",
+    "after": "return tier.capacity - occupiedSeats;",
+    "reproduced": true,
+    "observed": "ReferenceError on valid inventory query"
+  },
+  {
+    "name": "duplicate-charge",
+    "file": "lab3/src/trading.mjs",
+    "before": "this.recordPayment(orderId, order.price_cents);",
+    "after": "this.recordPayment(orderId, order.price_cents);\n      this.recordPayment(orderId, order.price_cents);",
+    "reproduced": true,
+    "observed": "UNIQUE constraint error; transaction rollback prevents double debit"
+  },
+  {
+    "name": "oversell-guard",
+    "file": "lab3/src/trading.mjs",
+    "before": "available > 0 || waitlist",
+    "after": "available >= 0 || waitlist",
+    "reproduced": true,
+    "observed": "User is prepaid/queued without opting in; no oversell because state guard remains"
+  },
+  {
+    "name": "refund-sign",
+    "file": "lab3/src/trading.mjs",
+    "before": "refundCents: order.paid_cents - fee,",
+    "after": "refundCents: order.paid_cents + fee,",
+    "reproduced": true,
+    "observed": "Quote exceeds payment: 12000 cents for 10000 cents paid"
+  },
+  {
+    "name": "reverse-fifo",
+    "file": "lab3/src/trading.mjs",
+    "before": "ORDER BY w.sequence LIMIT 1",
+    "after": "ORDER BY w.sequence DESC LIMIT 1",
+    "reproduced": true,
+    "observed": "Later waiter is promoted before earlier waiter"
+  }
+]

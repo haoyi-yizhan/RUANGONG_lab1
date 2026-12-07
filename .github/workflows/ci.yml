@@ -1,0 +1,55 @@
+name: Lab4 analysis and tests
+
+# Push runs every branch; PR runs against main. Manual execution is available after review.
+on:
+  push:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    # esverify 0.26.6 requires Z3 4.6; use the checksum-pinned Windows release tested locally.
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22.17.0'
+          cache: npm
+          cache-dependency-path: |
+            lab3/package-lock.json
+            lab4/package-lock.json
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install locked dependencies
+        run: |
+          npm ci --prefix lab3
+          npm ci --prefix lab4
+          python -m pip install -r lab4/requirements.txt
+      - name: Prepare pinned local esverify solver
+        working-directory: lab4
+        run: python scripts/setup-esverify.py
+      # Runs tests, ESLint + Biome, esverify and supplemental Z3; no project upload to analyzers.
+      - name: Verify analysis and all tests
+        working-directory: lab4
+        run: npm run verify
+      - name: Upload actual logs even on failure
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lab4-verification
+          path: |
+            lab4/evidence/final/
+            lab4/analyze/ESLint/final.json
+            lab4/analyze/Biome/
+            lab4/analyze/Z3/result.json
+            lab4/analyze/esverify/

@@ -1,0 +1,17 @@
+(node:37760) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+file:///WORKSPACE/repo/RUANGONG_lab1/lab4/analyze/baseline/src/events.mjs:22
+    const name = text(tier.name, '票档名称', 50);
+                           ^
+
+TypeError: Cannot read properties of null (reading 'name')
+    at file:///WORKSPACE/repo/RUANGONG_lab1/lab4/analyze/baseline/src/events.mjs:22:28
+    at Array.map (<anonymous>)
+    at sessionInput (file:///WORKSPACE/repo/RUANGONG_lab1/lab4/analyze/baseline/src/events.mjs:21:29)
+    at file:///WORKSPACE/repo/RUANGONG_lab1/lab4/analyze/baseline/src/events.mjs:44:50
+    at Array.map (<anonymous>)
+    at TicketingSystem.validateEvent (file:///WORKSPACE/repo/RUANGONG_lab1/lab4/analyze/baseline/src/events.mjs:44:37)
+    at TicketingSystem.createEvent (file:///WORKSPACE/repo/RUANGONG_lab1/lab4/analyze/baseline/src/events.mjs:87:24)
+    at file:///WORKSPACE/repo/RUANGONG_lab1/lab4/scripts/replay-crash.mjs:11:3
+
+Node.js v22.17.0

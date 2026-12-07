@@ -1,0 +1,29 @@
+{
+  "tool": "Biome",
+  "version": "2.6.10",
+  "sourceFiles": 23,
+  "project": {
+    "changed": 0,
+    "unchanged": 23,
+    "matches": 0,
+    "duration": 21377500,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "skipped": 0,
+    "suggestedFixesSkipped": 0,
+    "diagnosticsNotPrinted": 0,
+    "scannerDuration": 1154600
+  },
+  "selectedReports": {
+    "truePositive": 3,
+    "falsePositive": 1,
+    "falseDiscoveryShare": 0.25
+  },
+  "blindSpot": {
+    "category": "nested-null input",
+    "reportedDiagnostics": 0,
+    "runtimeError": "TypeError",
+    "interpretation": "A miss under the selected rules; not a false positive."
+  }
+}

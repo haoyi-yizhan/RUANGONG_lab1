@@ -1,0 +1,3 @@
+function tierName(tier) {
+  return tier.name;
+}

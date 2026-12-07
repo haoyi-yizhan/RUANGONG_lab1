@@ -1,0 +1,1609 @@
+{
+  "node": "v22.17.0",
+  "esverify": "0.26.6",
+  "solver": "Z3 4.6.0 (independent pinned executable)",
+  "remote": false,
+  "projectSHA256": "d5716601c368c40e3031f0159853f7ab76f94b11b40161a84bf5c4422438d4f6",
+  "compatibilityPatch": "setup-esverify.py normalizes CRLF in esverify model parsing only; verification rules unchanged.",
+  "differentialComparisons": 6008,
+  "transformation": "Extract current refundQuote; explicit now and numeric DAY; remove display reason; nonnegative Math.floor becomes Math.trunc. Bounds and transformation are part of scope.",
+  "results": [
+    {
+      "name": "08-refund-core-correct",
+      "elapsedMs": 8560,
+      "messages": [
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: order has property \"state\"",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 23,
+              "column": 8
+            },
+            "end": {
+              "line": 23,
+              "column": 19
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: if condition requires boolean: (order.state !== \"issued\")",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 23,
+              "column": 8
+            },
+            "end": {
+              "line": 23,
+              "column": 32
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator - requires number: startsAt",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 26,
+              "column": 18
+            },
+            "end": {
+              "line": 26,
+              "column": 26
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator - requires number: now",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 26,
+              "column": 29
+            },
+            "end": {
+              "line": 26,
+              "column": 32
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: order has property \"full_refund\"",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 27,
+              "column": 9
+            },
+            "end": {
+              "line": 27,
+              "column": 26
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator ! requires boolean: order.full_refund",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 27,
+              "column": 9
+            },
+            "end": {
+              "line": 27,
+              "column": 26
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator < requires number: until",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 27,
+              "column": 30
+            },
+            "end": {
+              "line": 27,
+              "column": 35
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator < requires number: 259200000",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 27,
+              "column": 38
+            },
+            "end": {
+              "line": 27,
+              "column": 47
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: if condition requires boolean: (!order.full_refund && (until < 259200000))",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 27,
+              "column": 8
+            },
+            "end": {
+              "line": 27,
+              "column": 47
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: order has property \"full_refund\"",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 30,
+              "column": 20
+            },
+            "end": {
+              "line": 30,
+              "column": 37
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator > requires number: until",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 30,
+              "column": 44
+            },
+            "end": {
+              "line": 30,
+              "column": 49
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator > requires number: 604800000",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 30,
+              "column": 52
+            },
+            "end": {
+              "line": 30,
+              "column": 61
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: Math has property \"trunc\"",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 31,
+              "column": 16
+            },
+            "end": {
+              "line": 31,
+              "column": 26
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: order has property \"paid_cents\"",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 31,
+              "column": 28
+            },
+            "end": {
+              "line": 31,
+              "column": 44
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator * requires number: order.paid_cents",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 31,
+              "column": 28
+            },
+            "end": {
+              "line": 31,
+              "column": 44
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator * requires number: percent",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 31,
+              "column": 47
+            },
+            "end": {
+              "line": 31,
+              "column": 54
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator + requires number or string: (order.paid_cents * percent)",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 31,
+              "column": 28
+            },
+            "end": {
+              "line": 31,
+              "column": 54
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator + requires number or string: 50",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 31,
+              "column": 57
+            },
+            "end": {
+              "line": 31,
+              "column": 59
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator / requires number: ((order.paid_cents * percent) + 50)",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 31,
+              "column": 28
+            },
+            "end": {
+              "line": 31,
+              "column": 59
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator / requires number: 100",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 31,
+              "column": 63
+            },
+            "end": {
+              "line": 31,
+              "column": 66
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: precondition Math.trunc((((order.paid_cents * percent) + 50) / 100))",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 31,
+              "column": 16
+            },
+            "end": {
+              "line": 31,
+              "column": 67
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: order has property \"paid_cents\"",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 36,
+              "column": 19
+            },
+            "end": {
+              "line": 36,
+              "column": 35
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator - requires number: order.paid_cents",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 36,
+              "column": 19
+            },
+            "end": {
+              "line": 36,
+              "column": 35
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator - requires number: fee",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 36,
+              "column": 38
+            },
+            "end": {
+              "line": 36,
+              "column": 41
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: ((typeof(result) === \"object\") && (result !== null))",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 10,
+              "column": 10
+            },
+            "end": {
+              "line": 10,
+              "column": 65
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: (result.allowed === ((order.state === \"issued\") && (order.full_refund || ((startsAt - now) >= 259200000))))",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 11,
+              "column": 10
+            },
+            "end": {
+              "line": 12,
+              "column": 55
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: (!result.allowed || ((((result.feeCents >= 0) && (result.refundCents >= 0)) && (result.refundCents <= order.paid_cents)) && ((result.refundCents + result.feeCents) === order.paid_cents)))",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 13,
+              "column": 10
+            },
+            "end": {
+              "line": 15,
+              "column": 62
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: (!result.allowed || (result.percent === (order.full_refund ? 0 : (((startsAt - now) > 604800000) ? 20 : 40))))",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 16,
+              "column": 10
+            },
+            "end": {
+              "line": 17,
+              "column": 66
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: (!result.allowed || (result.feeCents <= (((order.paid_cents * result.percent) + 50) / 100)))",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 18,
+              "column": 10
+            },
+            "end": {
+              "line": 19,
+              "column": 50
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: (!result.allowed || (result.feeCents > ((((order.paid_cents * result.percent) + 50) / 100) - 1)))",
+          "loc": {
+            "file": "08-refund-core-correct.js",
+            "start": {
+              "line": 20,
+              "column": 10
+            },
+            "end": {
+              "line": 21,
+              "column": 54
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "09-refund-core-sign-mutated",
+      "elapsedMs": 7703,
+      "messages": [
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: order has property \"state\"",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 23,
+              "column": 8
+            },
+            "end": {
+              "line": 23,
+              "column": 19
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: if condition requires boolean: (order.state !== \"issued\")",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 23,
+              "column": 8
+            },
+            "end": {
+              "line": 23,
+              "column": 32
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator - requires number: startsAt",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 26,
+              "column": 18
+            },
+            "end": {
+              "line": 26,
+              "column": 26
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator - requires number: now",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 26,
+              "column": 29
+            },
+            "end": {
+              "line": 26,
+              "column": 32
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: order has property \"full_refund\"",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 27,
+              "column": 9
+            },
+            "end": {
+              "line": 27,
+              "column": 26
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator ! requires boolean: order.full_refund",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 27,
+              "column": 9
+            },
+            "end": {
+              "line": 27,
+              "column": 26
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator < requires number: until",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 27,
+              "column": 30
+            },
+            "end": {
+              "line": 27,
+              "column": 35
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator < requires number: 259200000",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 27,
+              "column": 38
+            },
+            "end": {
+              "line": 27,
+              "column": 47
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: if condition requires boolean: (!order.full_refund && (until < 259200000))",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 27,
+              "column": 8
+            },
+            "end": {
+              "line": 27,
+              "column": 47
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: order has property \"full_refund\"",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 30,
+              "column": 20
+            },
+            "end": {
+              "line": 30,
+              "column": 37
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator > requires number: until",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 30,
+              "column": 44
+            },
+            "end": {
+              "line": 30,
+              "column": 49
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator > requires number: 604800000",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 30,
+              "column": 52
+            },
+            "end": {
+              "line": 30,
+              "column": 61
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: Math has property \"trunc\"",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 31,
+              "column": 16
+            },
+            "end": {
+              "line": 31,
+              "column": 26
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: order has property \"paid_cents\"",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 31,
+              "column": 28
+            },
+            "end": {
+              "line": 31,
+              "column": 44
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator * requires number: order.paid_cents",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 31,
+              "column": 28
+            },
+            "end": {
+              "line": 31,
+              "column": 44
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator * requires number: percent",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 31,
+              "column": 47
+            },
+            "end": {
+              "line": 31,
+              "column": 54
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator + requires number or string: (order.paid_cents * percent)",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 31,
+              "column": 28
+            },
+            "end": {
+              "line": 31,
+              "column": 54
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator + requires number or string: 50",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 31,
+              "column": 57
+            },
+            "end": {
+              "line": 31,
+              "column": 59
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator / requires number: ((order.paid_cents * percent) + 50)",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 31,
+              "column": 28
+            },
+            "end": {
+              "line": 31,
+              "column": 59
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator / requires number: 100",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 31,
+              "column": 63
+            },
+            "end": {
+              "line": 31,
+              "column": 66
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: precondition Math.trunc((((order.paid_cents * percent) + 50) / 100))",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 31,
+              "column": 16
+            },
+            "end": {
+              "line": 31,
+              "column": 67
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: order has property \"paid_cents\"",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 36,
+              "column": 19
+            },
+            "end": {
+              "line": 36,
+              "column": 35
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator + requires number or string: order.paid_cents",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 36,
+              "column": 19
+            },
+            "end": {
+              "line": 36,
+              "column": 35
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator + requires number or string: fee",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 36,
+              "column": 38
+            },
+            "end": {
+              "line": 36,
+              "column": 41
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: ((typeof(result) === \"object\") && (result !== null))",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 10,
+              "column": 10
+            },
+            "end": {
+              "line": 10,
+              "column": 65
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: (result.allowed === ((order.state === \"issued\") && (order.full_refund || ((startsAt - now) >= 259200000))))",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 11,
+              "column": 10
+            },
+            "end": {
+              "line": 12,
+              "column": 55
+            }
+          }
+        },
+        {
+          "status": "error",
+          "type": "incorrect",
+          "description": "refundQuote: (!result.allowed || ((((result.feeCents >= 0) && (result.refundCents >= 0)) && (result.refundCents <= order.paid_cents)) && ((result.refundCents + result.feeCents) === order.paid_cents)))",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 13,
+              "column": 10
+            },
+            "end": {
+              "line": 15,
+              "column": 62
+            }
+          },
+          "counterexample": {
+            "_tmp_0": "function () {\n}",
+            "startsAt": "604811640",
+            "Math": "{ random:function () {\n}, trunc:function (x_0) {\n  if ((x_0 === 2.1)) {\n    return 2;\n  }\n  return 2;\n}, max:function () {\n} }",
+            "fee": "2",
+            "_tmp_13": "2",
+            "_tmp_5": "{ random:function () {\n}, trunc:function (x_0) {\n  if ((x_0 === 2.1)) {\n    return 2;\n  }\n  return 2;\n}, max:function () {\n} }",
+            "percent": "20",
+            "parseInt": "function () {\n}",
+            "_tmp_4": "function (x_0) {\n  if ((x_0 === 2.1)) {\n    return 2;\n  }\n  return 2;\n}",
+            "_tmp_1": "{ isInteger:function () {\n} }",
+            "_tmp_6": "function () {\n}",
+            "_tmp_2": "function () {\n}",
+            "_tmp_8": "{ refundCents:10, percent:20, feeCents:2, allowed:true }",
+            "refundQuote": "x_0, x_1, x_2) => { refundCents: 10, percent: 20, feeCents: 2, allowed: true ",
+            "Number": "{ isInteger:function () {\n} }",
+            "until": "604809334",
+            "_this_10": "16",
+            "Array.slice": "function () {\n}",
+            "order": "{ state:issued, full_refund:false, paid_cents:8 }",
+            "_tmp_3": "function () {\n}",
+            "alert": "function () {\n}",
+            "_tmp_9": "12",
+            "_tmp_7": "{ log:function () {\n} }",
+            "now": "2306",
+            "_tmp_10": "13",
+            "_tmp_11": "{ refundCents:10, percent:20, feeCents:2, allowed:true }",
+            "String.substr": "function () {\n}",
+            "console": "{ log:function () {\n} }",
+            "String.substring": "function () {\n}"
+          },
+          "concreteInputs": {
+            "order": {
+              "state": "issued",
+              "full_refund": false,
+              "paid_cents": 8
+            },
+            "startsAt": 604811640,
+            "now": 2306
+          },
+          "error": "assertion failed"
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: (!result.allowed || (result.percent === (order.full_refund ? 0 : (((startsAt - now) > 604800000) ? 20 : 40))))",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 16,
+              "column": 10
+            },
+            "end": {
+              "line": 17,
+              "column": 66
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: (!result.allowed || (result.feeCents <= (((order.paid_cents * result.percent) + 50) / 100)))",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 18,
+              "column": 10
+            },
+            "end": {
+              "line": 19,
+              "column": 50
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: (!result.allowed || (result.feeCents > ((((order.paid_cents * result.percent) + 50) / 100) - 1)))",
+          "loc": {
+            "file": "09-refund-core-sign-mutated.js",
+            "start": {
+              "line": 20,
+              "column": 10
+            },
+            "end": {
+              "line": 21,
+              "column": 54
+            }
+          }
+        }
+      ],
+      "runtimeReplay": {
+        "inputs": {
+          "order": {
+            "state": "issued",
+            "full_refund": false,
+            "paid_cents": 8
+          },
+          "startsAt": 604811640,
+          "now": 2306
+        },
+        "until": 604809334,
+        "mutated": {
+          "allowed": true,
+          "percent": 20,
+          "feeCents": 2,
+          "refundCents": 10
+        },
+        "project": {
+          "allowed": true,
+          "percent": 20,
+          "feeCents": 2,
+          "refundCents": 6,
+          "reason": "退票手续费 20%"
+        },
+        "actualMismatch": true
+      }
+    },
+    {
+      "name": "10-refund-core-boundary-mutated",
+      "elapsedMs": 7587,
+      "messages": [
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: order has property \"state\"",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 23,
+              "column": 8
+            },
+            "end": {
+              "line": 23,
+              "column": 19
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: if condition requires boolean: (order.state !== \"issued\")",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 23,
+              "column": 8
+            },
+            "end": {
+              "line": 23,
+              "column": 32
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator - requires number: startsAt",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 26,
+              "column": 18
+            },
+            "end": {
+              "line": 26,
+              "column": 26
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator - requires number: now",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 26,
+              "column": 29
+            },
+            "end": {
+              "line": 26,
+              "column": 32
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: order has property \"full_refund\"",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 27,
+              "column": 9
+            },
+            "end": {
+              "line": 27,
+              "column": 26
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator ! requires boolean: order.full_refund",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 27,
+              "column": 9
+            },
+            "end": {
+              "line": 27,
+              "column": 26
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator <= requires number: until",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 27,
+              "column": 30
+            },
+            "end": {
+              "line": 27,
+              "column": 35
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator <= requires number: 259200000",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 27,
+              "column": 39
+            },
+            "end": {
+              "line": 27,
+              "column": 48
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: if condition requires boolean: (!order.full_refund && (until <= 259200000))",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 27,
+              "column": 8
+            },
+            "end": {
+              "line": 27,
+              "column": 48
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: order has property \"full_refund\"",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 30,
+              "column": 20
+            },
+            "end": {
+              "line": 30,
+              "column": 37
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator > requires number: until",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 30,
+              "column": 44
+            },
+            "end": {
+              "line": 30,
+              "column": 49
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator > requires number: 604800000",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 30,
+              "column": 52
+            },
+            "end": {
+              "line": 30,
+              "column": 61
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: Math has property \"trunc\"",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 31,
+              "column": 16
+            },
+            "end": {
+              "line": 31,
+              "column": 26
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: order has property \"paid_cents\"",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 31,
+              "column": 28
+            },
+            "end": {
+              "line": 31,
+              "column": 44
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator * requires number: order.paid_cents",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 31,
+              "column": 28
+            },
+            "end": {
+              "line": 31,
+              "column": 44
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator * requires number: percent",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 31,
+              "column": 47
+            },
+            "end": {
+              "line": 31,
+              "column": 54
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator + requires number or string: (order.paid_cents * percent)",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 31,
+              "column": 28
+            },
+            "end": {
+              "line": 31,
+              "column": 54
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator + requires number or string: 50",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 31,
+              "column": 57
+            },
+            "end": {
+              "line": 31,
+              "column": 59
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator / requires number: ((order.paid_cents * percent) + 50)",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 31,
+              "column": 28
+            },
+            "end": {
+              "line": 31,
+              "column": 59
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator / requires number: 100",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 31,
+              "column": 63
+            },
+            "end": {
+              "line": 31,
+              "column": 66
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: precondition Math.trunc((((order.paid_cents * percent) + 50) / 100))",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 31,
+              "column": 16
+            },
+            "end": {
+              "line": 31,
+              "column": 67
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: order has property \"paid_cents\"",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 36,
+              "column": 19
+            },
+            "end": {
+              "line": 36,
+              "column": 35
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator - requires number: order.paid_cents",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 36,
+              "column": 19
+            },
+            "end": {
+              "line": 36,
+              "column": 35
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: operator - requires number: fee",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 36,
+              "column": 38
+            },
+            "end": {
+              "line": 36,
+              "column": 41
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: ((typeof(result) === \"object\") && (result !== null))",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 10,
+              "column": 10
+            },
+            "end": {
+              "line": 10,
+              "column": 65
+            }
+          }
+        },
+        {
+          "status": "error",
+          "type": "incorrect",
+          "description": "refundQuote: (result.allowed === ((order.state === \"issued\") && (order.full_refund || ((startsAt - now) >= 259200000))))",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 11,
+              "column": 10
+            },
+            "end": {
+              "line": 12,
+              "column": 55
+            }
+          },
+          "counterexample": {
+            "_tmp_0": "function () {\n}",
+            "startsAt": "604800001",
+            "Math": "{ random:function () {\n}, trunc:function (x_0) {\n  if ((x_0 === undefined)) {\n    return -1;\n  }\n  return undefined;\n}, max:function () {\n} }",
+            "fee": "false",
+            "_tmp_14": "undefined",
+            "_tmp_13": "-1",
+            "_tmp_15": "undefined",
+            "_tmp_5": "{ random:function () {\n}, trunc:function (x_0) {\n  if ((x_0 === undefined)) {\n    return -1;\n  }\n  return undefined;\n}, max:function () {\n} }",
+            "percent": "true",
+            "parseInt": "function () {\n}",
+            "_tmp_4": "function (x_0) {\n  if ((x_0 === undefined)) {\n    return -1;\n  }\n  return undefined;\n}",
+            "_tmp_1": "{ isInteger:function () {\n} }",
+            "_tmp_6": "function (x_0) {\n  if ((x_0 === undefined)) {\n    return undefined;\n  }\n  return undefined;\n}",
+            "_tmp_2": "function () {\n}",
+            "_tmp_8": "{ refundCents:0, feeCents:0, allowed:false }",
+            "refundQuote": "x_0, x_1, x_2) => { refundCents: 0, feeCents: 0, allowed: false ",
+            "Number": "{ isInteger:function () {\n} }",
+            "until": "259200000",
+            "_this_10": "4",
+            "Array.slice": "function () {\n}",
+            "order": "{ length:0, paid_cents:1, state:issued, full_refund:false, _str_:false }",
+            "_tmp_3": "function () {\n}",
+            "alert": "function (x_0) {\n  if ((x_0 === undefined)) {\n    return undefined;\n  }\n  return undefined;\n}",
+            "_tmp_9": "false",
+            "_tmp_7": "{ log:function (x_0) {\n  if ((x_0 === undefined)) {\n    return undefined;\n  }\n  return undefined;\n} }",
+            "now": "345600001",
+            "_tmp_10": "{ refundCents:0, feeCents:0, allowed:false }",
+            "_tmp_11": "false",
+            "String.substr": "function () {\n}",
+            "console": "{ log:function (x_0) {\n  if ((x_0 === undefined)) {\n    return undefined;\n  }\n  return undefined;\n} }",
+            "String.substring": "function () {\n}"
+          },
+          "concreteInputs": {
+            "order": {
+              "length": 0,
+              "paid_cents": 1,
+              "state": "issued",
+              "full_refund": false,
+              "_str_": false
+            },
+            "startsAt": 604800001,
+            "now": 345600001
+          },
+          "error": "assertion failed"
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: (!result.allowed || ((((result.feeCents >= 0) && (result.refundCents >= 0)) && (result.refundCents <= order.paid_cents)) && ((result.refundCents + result.feeCents) === order.paid_cents)))",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 13,
+              "column": 10
+            },
+            "end": {
+              "line": 15,
+              "column": 62
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: (!result.allowed || (result.percent === (order.full_refund ? 0 : (((startsAt - now) > 604800000) ? 20 : 40))))",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 16,
+              "column": 10
+            },
+            "end": {
+              "line": 17,
+              "column": 66
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: (!result.allowed || (result.feeCents <= (((order.paid_cents * result.percent) + 50) / 100)))",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 18,
+              "column": 10
+            },
+            "end": {
+              "line": 19,
+              "column": 50
+            }
+          }
+        },
+        {
+          "status": "verified",
+          "type": null,
+          "description": "refundQuote: (!result.allowed || (result.feeCents > ((((order.paid_cents * result.percent) + 50) / 100) - 1)))",
+          "loc": {
+            "file": "10-refund-core-boundary-mutated.js",
+            "start": {
+              "line": 20,
+              "column": 10
+            },
+            "end": {
+              "line": 21,
+              "column": 54
+            }
+          }
+        }
+      ],
+      "runtimeReplay": {
+        "inputs": {
+          "order": {
+            "length": 0,
+            "paid_cents": 1,
+            "state": "issued",
+            "full_refund": false,
+            "_str_": false
+          },
+          "startsAt": 604800001,
+          "now": 345600001
+        },
+        "until": 259200000,
+        "mutated": {
+          "allowed": false,
+          "feeCents": 0,
+          "refundCents": 0
+        },
+        "project": {
+          "allowed": true,
+          "percent": 40,
+          "feeCents": 0,
+          "refundCents": 1,
+          "reason": "退票手续费 40%"
+        },
+        "actualMismatch": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "tool": "Biome",
+  "version": "2.6.10",
+  "engine": "independent parser and linter; no ESLint plugin",
+  "mode": "lint only, explicit 9 correctness/suspicious/security rules, no write/no network",
+  "scope": [
+    "../lab3/src",
+    "../lab3/public/app.js",
+    "../lab3/scripts",
+    "../lab3/tests",
+    "../lab3/eslint.config.mjs"
+  ],
+  "sourceFiles": 23,
+  "files": [
+    {
+      "file": "src/auth.mjs",
+      "sha256": "8af36167f7f84813c8f48667c7682275dd211b6598ff1c082aeecf66719777a7"
+    },
+    {
+      "file": "src/database.mjs",
+      "sha256": "2aafd2b24835bebc2d1b229204cc0988a2dda1f98f0759969d0d487341a8061e"
+    },
+    {
+      "file": "src/errors.mjs",
+      "sha256": "05fe40dab94f15967912e76d79506c371f8e09928c03445cfea816ebb96bb0ed"
+    },
+    {
+      "file": "src/events.mjs",
+      "sha256": "bb9cd8102b68607a9b1ba4675a7e26b4fab079997adf51b3913cb1b742cf3e60"
+    },
+    {
+      "file": "src/operations.mjs",
+      "sha256": "40175000ca37c95864843c15d77907a07fdfbfd9e41326e0fd44cd9db0cc6aab"
+    },
+    {
+      "file": "src/queries.mjs",
+      "sha256": "04be9e53ff15f0ae023bbebe20cc8eb21a01cfe0a7e0c507d797007c6af45ec6"
+    },
+    {
+      "file": "src/security.mjs",
+      "sha256": "520c39402d5d7a726eb7b20d02c87a86f0117f85c23c03196d88650a1dc49949"
+    },
+    {
+      "file": "src/server.mjs",
+      "sha256": "c2ccf459e17b9b1c12b28c45f8f2c6ddc6a526d9749d533fa445f25a82bda32f"
+    },
+    {
+      "file": "src/support.mjs",
+      "sha256": "ad7d00cf1864b3e2c4c31b6f90e0622e47fa6ebb0b45f82c85a29f465db909a5"
+    },
+    {
+      "file": "src/system.mjs",
+      "sha256": "f6d2a0deff08dbf439e6543d1a87ffb667d10b2c7633fd033444a526d6c54b65"
+    },
+    {
+      "file": "src/trading.mjs",
+      "sha256": "d5716601c368c40e3031f0159853f7ab76f94b11b40161a84bf5c4422438d4f6"
+    },
+    {
+      "file": "scripts/benchmark.mjs",
+      "sha256": "f54033c803911b6a1ea9447069d5294f49c01c9a0421e25645808aad7854024f"
+    },
+    {
+      "file": "scripts/browser-smoke.mjs",
+      "sha256": "8d174640cf9488a4934f0f95450dab00cce3b249f322f1b1f97af74f6dd20c6a"
+    },
+    {
+      "file": "scripts/build.mjs",
+      "sha256": "82492fa47c7685bca709e520ff03f8a385e2d075e92dc3ff0ada92c56c20b696"
+    },
+    {
+      "file": "scripts/check.mjs",
+      "sha256": "b52c4d1a867942cd00c9fe4592f8f55df1854386c045b2abdf6aae5aa9cbf5a7"
+    },
+    {
+      "file": "scripts/count-lines.mjs",
+      "sha256": "2ce1adc7109d632d4677b487b653b181c9bda9a65f051e120acb129a9ddb2763"
+    },
+    {
+      "file": "scripts/style-evidence.mjs",
+      "sha256": "fd74e5434eed2f439e9a957d5329b1ad49b2f108cf052723224cd0e5dfbb5f9d"
+    },
+    {
+      "file": "scripts/test-evidence.mjs",
+      "sha256": "beeaa3f5221e1aee8bc928b0e7091f6d1b18afc1a5a3b1e94553bc83ccc33d2b"
+    },
+    {
+      "file": "tests/acceptance.test.mjs",
+      "sha256": "e077c7a4464d4aa83710960fbf3f54b26a1250fae74da2fe7a72e712f9c2d32f"
+    },
+    {
+      "file": "tests/payment-clock.test.mjs",
+      "sha256": "8a6066bd5ffe6d536c66238911cd62ef1885717a4322733a4cf85bafe5515985"
+    },
+    {
+      "file": "tests/recovery-child.mjs",
+      "sha256": "663d7e38a43f4dcd4fc8b15664b5bf4d35f0e54ea5a2e7e3d7f24b33da0320c3"
+    },
+    {
+      "file": "public/app.js",
+      "sha256": "c312879140178222fed00f7c5852ca8371a8944fc68b05a5b07fdc143bc17c1e"
+    },
+    {
+      "file": "eslint.config.mjs",
+      "sha256": "79d0524c79f0ce5cf78932325002f60dd76b16cf4f5b201c9850447f7be43d1a"
+    }
+  ],
+  "projectExitCode": 0,
+  "projectSummary": {
+    "changed": 0,
+    "unchanged": 23,
+    "matches": 0,
+    "duration": 21377500,
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "skipped": 0,
+    "suggestedFixesSkipped": 0,
+    "diagnosticsNotPrinted": 0,
+    "scannerDuration": 1154600
+  },
+  "selectedReports": {
+    "truePositive": 3,
+    "falsePositive": 1,
+    "falseDiscoveryShare": 0.25
+  },
+  "blindSpot": {
+    "category": "nested-null input",
+    "reportedDiagnostics": 0,
+    "runtimeError": "TypeError",
+    "interpretation": "A miss under the selected rules; not a false positive."
+  },
+  "limits": "Selected fixture results, not production defect counts or general tool precision. Constant eval is a correct rule match but not evidence of user-input injection."
+}

@@ -37,13 +37,11 @@ function count(source) {
         const marker = html ? '-->' : '*/';
         const end = text.indexOf(marker);
         if (end < 0) {
-          text = '';
           break;
         }
         text = text.slice(end + marker.length).trim();
         block = html = false;
       } else if (text.startsWith('//')) {
-        text = '';
         break;
       } else if (text.startsWith('/*')) {
         block = true;

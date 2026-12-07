@@ -1,0 +1,3 @@
+function constantCalculation() {
+  return eval("2 + 2");
+}

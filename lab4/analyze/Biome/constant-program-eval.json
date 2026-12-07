@@ -1,0 +1,35 @@
+{
+  "summary": {
+    "changed": 0,
+    "unchanged": 1,
+    "matches": 0,
+    "duration": 3295600,
+    "errors": 1,
+    "warnings": 0,
+    "infos": 0,
+    "skipped": 0,
+    "suggestedFixesSkipped": 0,
+    "diagnosticsNotPrinted": 0,
+    "scannerDuration": 2912400
+  },
+  "diagnostics": [
+    {
+      "severity": "error",
+      "message": "Do not use eval().",
+      "category": "lint/security/noGlobalEval",
+      "location": {
+        "path": ".tools\\biome-fixtures\\constant-program-eval.js",
+        "start": {
+          "line": 2,
+          "column": 10
+        },
+        "end": {
+          "line": 2,
+          "column": 14
+        }
+      },
+      "advices": []
+    }
+  ],
+  "command": "lint"
+}

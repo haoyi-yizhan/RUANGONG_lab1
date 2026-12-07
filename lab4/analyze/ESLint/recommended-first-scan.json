@@ -1,0 +1,196 @@
+[
+  {
+    "file": "public/app.js",
+    "messages": [
+      {
+        "ruleId": "no-redeclare",
+        "severity": 2,
+        "message": "'navigation' is already defined as a built-in global variable.",
+        "line": 9,
+        "column": 7,
+        "messageId": "redeclaredAsBuiltin",
+        "endLine": 9,
+        "endColumn": 17
+      },
+      {
+        "ruleId": "no-irregular-whitespace",
+        "severity": 2,
+        "message": "Irregular whitespace not allowed.",
+        "line": 898,
+        "column": 47,
+        "messageId": "noIrregularWhitespace",
+        "endLine": 898,
+        "endColumn": 48
+      },
+      {
+        "ruleId": "no-irregular-whitespace",
+        "severity": 2,
+        "message": "Irregular whitespace not allowed.",
+        "line": 1495,
+        "column": 56,
+        "messageId": "noIrregularWhitespace",
+        "endLine": 1495,
+        "endColumn": 57
+      },
+      {
+        "ruleId": "no-irregular-whitespace",
+        "severity": 2,
+        "message": "Irregular whitespace not allowed.",
+        "line": 1495,
+        "column": 71,
+        "messageId": "noIrregularWhitespace",
+        "endLine": 1495,
+        "endColumn": 72
+      }
+    ],
+    "errorCount": 4,
+    "warningCount": 0
+  },
+  {
+    "file": "src/auth.mjs",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  {
+    "file": "src/database.mjs",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  {
+    "file": "src/errors.mjs",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  {
+    "file": "src/events.mjs",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  {
+    "file": "src/operations.mjs",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  {
+    "file": "src/queries.mjs",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  {
+    "file": "src/security.mjs",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  {
+    "file": "src/server.mjs",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  {
+    "file": "src/support.mjs",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  {
+    "file": "src/system.mjs",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  {
+    "file": "src/trading.mjs",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  {
+    "file": "scripts/benchmark.mjs",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  {
+    "file": "scripts/browser-smoke.mjs",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  {
+    "file": "scripts/build.mjs",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  {
+    "file": "scripts/check.mjs",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  {
+    "file": "scripts/count-lines.mjs",
+    "messages": [
+      {
+        "ruleId": "no-useless-assignment",
+        "severity": 2,
+        "message": "The value assigned to 'text' is not used in subsequent statements.",
+        "line": 40,
+        "column": 11,
+        "messageId": "unnecessaryAssignment",
+        "endLine": 40,
+        "endColumn": 15
+      },
+      {
+        "ruleId": "no-useless-assignment",
+        "severity": 2,
+        "message": "The value assigned to 'text' is not used in subsequent statements.",
+        "line": 46,
+        "column": 9,
+        "messageId": "unnecessaryAssignment",
+        "endLine": 46,
+        "endColumn": 13
+      }
+    ],
+    "errorCount": 2,
+    "warningCount": 0
+  },
+  {
+    "file": "scripts/style-evidence.mjs",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  {
+    "file": "scripts/test-evidence.mjs",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  {
+    "file": "tests/acceptance.test.mjs",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  {
+    "file": "tests/payment-clock.test.mjs",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  },
+  {
+    "file": "tests/recovery-child.mjs",
+    "messages": [],
+    "errorCount": 0,
+    "warningCount": 0
+  }
+]

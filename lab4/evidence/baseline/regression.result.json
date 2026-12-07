@@ -1,0 +1,14 @@
+{
+  "command": [
+    "node",
+    "--test",
+    "test/regression.test.mjs"
+  ],
+  "started": "2026-12-06T11:18:12.120Z",
+  "finished": "2026-12-06T11:18:19.132Z",
+  "node": "v22.17.0",
+  "platform": "win32",
+  "exitCode": 1,
+  "signal": null,
+  "error": null
+}

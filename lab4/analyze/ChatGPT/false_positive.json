@@ -1,0 +1,24 @@
+[
+  {
+    "id": "LLM-FP1",
+    "CWE": "CWE-841",
+    "name": "Duplicate debit hypothesis",
+    "File": "lab3/src/trading.mjs",
+    "Line": 143,
+    "At": "two consecutive recordPayment calls",
+    "evidence": "analyze/mutation-results.json",
+    "adjudication": "仅作为候选命题检验；UNIQUE(order_id)及事务回滚使实际扣款0次，不能称为重复扣款。实际可用性错误不被否认。",
+    "scope": "isolated injection"
+  },
+  {
+    "id": "LLM-FP2",
+    "CWE": "CWE-840",
+    "name": "Oversell hypothesis",
+    "File": "lab3/src/trading.mjs",
+    "Line": 51,
+    "At": "available >= 0 || waitlist",
+    "evidence": "analyze/mutation-results.json",
+    "adjudication": "仅放宽入口不导致超售，后续available>0决定pending/waiting；实际是未经选择候补预付。",
+    "scope": "isolated injection"
+  }
+]

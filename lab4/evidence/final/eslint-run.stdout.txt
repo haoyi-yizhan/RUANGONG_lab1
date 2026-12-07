@@ -1,0 +1,8 @@
+{
+  "tool": "ESLint",
+  "version": "10.15.0",
+  "baseline": false,
+  "files": 22,
+  "errors": 0,
+  "warnings": 0
+}

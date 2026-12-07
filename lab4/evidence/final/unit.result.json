@@ -1,0 +1,14 @@
+{
+  "name": "unit",
+  "command": [
+    "node",
+    "--test",
+    "--experimental-test-coverage",
+    "test/unit.test.mjs"
+  ],
+  "started": "2026-12-07T02:50:32.620Z",
+  "finished": "2026-12-07T02:50:33.091Z",
+  "exitCode": 0,
+  "signal": null,
+  "error": null
+}

@@ -1,0 +1,12 @@
+{
+  "name": "biome-run",
+  "command": [
+    "node",
+    "scripts/biome-analysis.mjs"
+  ],
+  "started": "2026-12-07T02:50:50.351Z",
+  "finished": "2026-12-07T02:50:58.953Z",
+  "exitCode": 0,
+  "signal": null,
+  "error": null
+}

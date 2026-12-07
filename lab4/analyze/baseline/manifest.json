@@ -1,0 +1,60 @@
+{
+  "git": "280148d",
+  "files": [
+    {
+      "file": "auth.mjs",
+      "sha256": "8af36167f7f84813c8f48667c7682275dd211b6598ff1c082aeecf66719777a7",
+      "matchesGitBaselineIgnoringCRLF": true
+    },
+    {
+      "file": "database.mjs",
+      "sha256": "2aafd2b24835bebc2d1b229204cc0988a2dda1f98f0759969d0d487341a8061e",
+      "matchesGitBaselineIgnoringCRLF": true
+    },
+    {
+      "file": "errors.mjs",
+      "sha256": "05fe40dab94f15967912e76d79506c371f8e09928c03445cfea816ebb96bb0ed",
+      "matchesGitBaselineIgnoringCRLF": true
+    },
+    {
+      "file": "events.mjs",
+      "sha256": "d5f2c0d75b40cee53d893732b93e45f98953901192e363c685b51832ff608780",
+      "matchesGitBaselineIgnoringCRLF": true
+    },
+    {
+      "file": "operations.mjs",
+      "sha256": "40175000ca37c95864843c15d77907a07fdfbfd9e41326e0fd44cd9db0cc6aab",
+      "matchesGitBaselineIgnoringCRLF": true
+    },
+    {
+      "file": "queries.mjs",
+      "sha256": "3b17a39435099c120e63dde03a2938917a9ff0d98f4b38b8005fdc176126f7be",
+      "matchesGitBaselineIgnoringCRLF": true
+    },
+    {
+      "file": "security.mjs",
+      "sha256": "520c39402d5d7a726eb7b20d02c87a86f0117f85c23c03196d88650a1dc49949",
+      "matchesGitBaselineIgnoringCRLF": true
+    },
+    {
+      "file": "server.mjs",
+      "sha256": "c2ccf459e17b9b1c12b28c45f8f2c6ddc6a526d9749d533fa445f25a82bda32f",
+      "matchesGitBaselineIgnoringCRLF": true
+    },
+    {
+      "file": "support.mjs",
+      "sha256": "ad7d00cf1864b3e2c4c31b6f90e0622e47fa6ebb0b45f82c85a29f465db909a5",
+      "matchesGitBaselineIgnoringCRLF": true
+    },
+    {
+      "file": "system.mjs",
+      "sha256": "f6d2a0deff08dbf439e6543d1a87ffb667d10b2c7633fd033444a526d6c54b65",
+      "matchesGitBaselineIgnoringCRLF": true
+    },
+    {
+      "file": "trading.mjs",
+      "sha256": "d5716601c368c40e3031f0159853f7ab76f94b11b40161a84bf5c4422438d4f6",
+      "matchesGitBaselineIgnoringCRLF": true
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "formal-supplement",
+  "command": [
+    "python",
+    "scripts/formal.py"
+  ],
+  "started": "2026-12-07T02:51:23.358Z",
+  "finished": "2026-12-07T02:51:23.714Z",
+  "exitCode": 0,
+  "signal": null,
+  "error": null
+}

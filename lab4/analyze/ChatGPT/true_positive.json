@@ -1,0 +1,35 @@
+[
+  {
+    "id": "LLM-TP1",
+    "CWE": "CWE-476",
+    "name": "Nested null input",
+    "File": "lab3/src/events.mjs",
+    "Line": 22,
+    "At": "text(tier.name, ...)",
+    "evidence": "evidence/baseline/regression.stdout.txt; evidence/baseline/fuzz.json",
+    "adjudication": "null票档使DomainError约定被TypeError打断；HTTP为500而应为400。",
+    "scope": "baseline"
+  },
+  {
+    "id": "LLM-TP2",
+    "CWE": "CWE-778",
+    "name": "Missing denial audit",
+    "File": "lab3/src/queries.mjs",
+    "Line": 174,
+    "At": "ensure(!filters.userId || filters.userId === actor.id, ...)",
+    "evidence": "evidence/baseline/regression.stdout.txt; evidence/final/regression.stdout.txt",
+    "adjudication": "拒绝正确但漏日志，违反REQ-024；未发现订单泄露。",
+    "scope": "baseline"
+  },
+  {
+    "id": "LLM-TP3",
+    "CWE": "CWE-840",
+    "name": "Cross-session conjunction",
+    "File": "lab3/src/queries.mjs",
+    "Line": 103,
+    "At": "independent EXISTS for available tiers",
+    "evidence": "evidence/baseline/regression.stdout.txt; evidence/final/regression.stdout.txt",
+    "adjudication": "A厅满B厅有票仍命中A厅+有票，修复后所有条件关联同一session。",
+    "scope": "baseline"
+  }
+]

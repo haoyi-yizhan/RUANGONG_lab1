@@ -1,0 +1,13 @@
+{
+  "name": "formal",
+  "command": [
+    "node",
+    "scripts/esverify-formal.cjs",
+    "--core-only"
+  ],
+  "started": "2026-12-07T02:50:58.957Z",
+  "finished": "2026-12-07T02:51:23.355Z",
+  "exitCode": 0,
+  "signal": null,
+  "error": null
+}

@@ -6,3 +6,8 @@ lab3/artifacts/
 *.log
 lab3/node_modules/
 lab3/.npm-cache/
+lab4/node_modules/
+lab4/.coverage/
+lab4/output/
+lab4/report/
+lab4/.tools/

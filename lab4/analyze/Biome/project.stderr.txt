@@ -1,0 +1,1 @@
+The `json` and `json-pretty` reporters are experimental and may change in patch releases.

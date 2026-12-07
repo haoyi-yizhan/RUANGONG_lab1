@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ESVERIFY-TP1",
+    "CWE": "CWE-682",
+    "name": "Wrong refund sign",
+    "File": "lab4/analyze/esverify/cases/09-refund-core-sign-mutated.js",
+    "Line": 13,
+    "At": "refundQuote: (!result.allowed || ((((result.feeCents >= 0) && (result.refundCents >= 0)) && (result.refundCents <= order.paid_cents)) && ((result.refundCents + result.feeCents) === order.paid_cents)))",
+    "evidence": "analyze/esverify/result.json; analyze/esverify/smt/",
+    "adjudication": "esverify生成反例，真实JS重放与原函数结果不同；具体输入和前后结果见runtimeReplay。",
+    "scope": "isolated mutation of extracted refund core"
+  },
+  {
+    "id": "ESVERIFY-TP2",
+    "CWE": "CWE-193",
+    "name": "Three-day boundary",
+    "File": "lab4/analyze/esverify/cases/10-refund-core-boundary-mutated.js",
+    "Line": 11,
+    "At": "refundQuote: (result.allowed === ((order.state === \"issued\") && (order.full_refund || ((startsAt - now) >= 259200000))))",
+    "evidence": "analyze/esverify/result.json; analyze/esverify/smt/",
+    "adjudication": "esverify生成反例，真实JS重放与原函数结果不同；具体输入和前后结果见runtimeReplay。",
+    "scope": "isolated mutation of extracted refund core"
+  }
+]

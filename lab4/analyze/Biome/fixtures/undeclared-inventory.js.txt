@@ -1,0 +1,3 @@
+function remaining(capacity, occupied) {
+  return capacity - occupiedSeats;
+}

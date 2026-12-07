@@ -1,0 +1,13 @@
+{
+  "name": "regression",
+  "command": [
+    "node",
+    "--test",
+    "test/regression.test.mjs"
+  ],
+  "started": "2026-12-07T02:50:37.659Z",
+  "finished": "2026-12-07T02:50:47.421Z",
+  "exitCode": 0,
+  "signal": null,
+  "error": null
+}

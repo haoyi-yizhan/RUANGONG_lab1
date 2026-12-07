@@ -1,0 +1,35 @@
+[
+  {
+    "id": "Z3-TP1",
+    "CWE": "CWE-840",
+    "name": "Oversell in reduced reservation model",
+    "File": "lab4/scripts/formal.py",
+    "Line": null,
+    "At": "occupied=capacity=1; guard remaining>=0",
+    "evidence": "analyze/Z3/result.json",
+    "adjudication": "模型允许occupied+1超过capacity；只证明简化模型错误，实际JS另有状态保护，不能外推实际超售。",
+    "scope": "mathematical model injection"
+  },
+  {
+    "id": "Z3-TP2",
+    "CWE": "CWE-682",
+    "name": "Wrong refund sign",
+    "File": "lab4/scripts/formal.py",
+    "Line": null,
+    "At": "paid=2, fee=1, refund=paid+fee",
+    "evidence": "analyze/Z3/result.json",
+    "adjudication": "加号使金额守恒失败；实际JS植入副本也得到错误报价。",
+    "scope": "mathematical model injection"
+  },
+  {
+    "id": "Z3-TP3",
+    "CWE": "CWE-841",
+    "name": "Reversed queue",
+    "File": "lab4/scripts/formal.py",
+    "Line": null,
+    "At": "first=1, second=2, selected=2",
+    "evidence": "analyze/Z3/result.json",
+    "adjudication": "两人队列模型的倒序违背FIFO，实际植入副本亦复现。",
+    "scope": "mathematical model injection"
+  }
+]

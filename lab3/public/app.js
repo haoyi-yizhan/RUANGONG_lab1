@@ -6,7 +6,7 @@ function serverNow() {
   return serverClock ? serverClock.time + performance.now() - serverClock.receivedAt : Date.now();
 }
 const content = document.querySelector('#content');
-const navigation = document.querySelector('#navigation');
+const navigationElement = document.querySelector('#navigation');
 const dialog = document.querySelector('#dialog');
 const dialogContent = document.querySelector('#dialog-content');
 const notice = document.querySelector('#notice');
@@ -470,7 +470,7 @@ function nav() {
   if (state.user?.role === 'checker') {
     items = [['checkin', '核销']];
   }
-  navigation.replaceChildren(
+  navigationElement.replaceChildren(
     ...items.map(([id, title]) =>
       el(
         'button',

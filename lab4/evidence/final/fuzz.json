@@ -1,0 +1,17 @@
+{
+  "tool": "fast-check",
+  "version": "4.11.0",
+  "seed": 20261206,
+  "requestedRuns": 1000,
+  "numRuns": 1000,
+  "numShrinks": 0,
+  "failed": false,
+  "counterexample": null,
+  "counterexamplePath": null,
+  "error": null,
+  "scope": "Direct createEvent API; unexpected exception is the crash oracle. HTTP catches it as 500, process need not terminate.",
+  "refundProperty": {
+    "failed": false,
+    "numRuns": 2000
+  }
+}

@@ -1,0 +1,3 @@
+function quote(paid) {
+  return { refundCents: paid, refundCents: 0 };
+}

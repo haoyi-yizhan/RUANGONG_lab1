@@ -100,14 +100,14 @@ export const queryMethods = {
       sessionClauses.push('s.starts_at<=?');
       values.push(timestamp(filters.to, '筛选结束时间'));
     }
-    clauses.push(`EXISTS (SELECT 1 FROM sessions s WHERE ${sessionClauses.join(' AND ')})`);
     if (filters.available === 'true') {
-      clauses.push(`EXISTS (SELECT 1 FROM tiers t JOIN sessions sale ON sale.id=t.session_id
-        WHERE sale.event_id=e.id AND sale.sale_at<=? AND sale.deadline>?
+      sessionClauses.push(`s.sale_at<=? AND s.deadline>? AND EXISTS (
+        SELECT 1 FROM tiers t WHERE t.session_id=s.id
         AND t.capacity>(SELECT COUNT(*) FROM orders o WHERE o.tier_id=t.id
           AND o.state IN ('pending','issued','checked_in','redeemed','absent')))`);
       values.push(this.now(), this.now());
     }
+    clauses.push(`EXISTS (SELECT 1 FROM sessions s WHERE ${sessionClauses.join(' AND ')})`);
     return this.db
       .prepare(
         `SELECT e.* FROM events e WHERE ${clauses.join(' AND ')}
@@ -171,12 +171,10 @@ export const queryMethods = {
     if (actor.role === 'participant') {
       clauses.push('o.user_id=?');
       values.push(actor.id);
-      ensure(
-        !filters.userId || filters.userId === actor.id,
-        'FORBIDDEN',
-        '只能查询自己的订单',
-        403,
-      );
+      if (filters.userId && filters.userId !== actor.id) {
+        this.audit(actor.id, 'access_denied', 'user_orders', filters.userId, '', 'denied');
+        ensure(false, 'FORBIDDEN', '只能查询自己的订单', 403);
+      }
     } else if (filters.userId) {
       clauses.push('o.user_id=?');
       values.push(filters.userId);

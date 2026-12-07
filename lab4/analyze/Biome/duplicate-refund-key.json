@@ -1,0 +1,47 @@
+{
+  "summary": {
+    "changed": 0,
+    "unchanged": 1,
+    "matches": 0,
+    "duration": 3292200,
+    "errors": 1,
+    "warnings": 0,
+    "infos": 0,
+    "skipped": 0,
+    "suggestedFixesSkipped": 0,
+    "diagnosticsNotPrinted": 0,
+    "scannerDuration": 2475400
+  },
+  "diagnostics": [
+    {
+      "severity": "error",
+      "message": "This property is later overwritten by an object member with the same name.",
+      "category": "lint/suspicious/noDuplicateObjectKeys",
+      "location": {
+        "path": ".tools\\biome-fixtures\\duplicate-refund-key.js",
+        "start": {
+          "line": 2,
+          "column": 12
+        },
+        "end": {
+          "line": 2,
+          "column": 29
+        }
+      },
+      "advices": [
+        {
+          "start": {
+            "line": 2,
+            "column": 31
+          },
+          "end": {
+            "line": 2,
+            "column": 45
+          },
+          "text": "Unsafe fix: Remove this property."
+        }
+      ]
+    }
+  ],
+  "command": "lint"
+}

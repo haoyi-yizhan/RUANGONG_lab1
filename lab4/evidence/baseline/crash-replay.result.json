@@ -1,0 +1,13 @@
+{
+  "command": [
+    "node",
+    "scripts/replay-crash.mjs"
+  ],
+  "started": "2026-12-06T11:26:36.535Z",
+  "finished": "2026-12-06T11:26:37.926Z",
+  "node": "v22.17.0",
+  "platform": "win32",
+  "exitCode": 1,
+  "signal": null,
+  "error": null
+}

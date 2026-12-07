@@ -1,0 +1,3 @@
+function isIssued(state) {
+  return state == 1;
+}

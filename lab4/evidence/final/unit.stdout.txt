@@ -1,0 +1,180 @@
+TAP version 13
+# (node:36664) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: refundQuote: 8 days: 20%
+ok 1 - refundQuote: 8 days: 20%
+  ---
+  duration_ms: 2.3053
+  type: 'test'
+  ...
+# Subtest: refundQuote: 7 days plus 1ms: 20%
+ok 2 - refundQuote: 7 days plus 1ms: 20%
+  ---
+  duration_ms: 0.149
+  type: 'test'
+  ...
+# Subtest: refundQuote: exactly 7 days: 40%
+ok 3 - refundQuote: exactly 7 days: 40%
+  ---
+  duration_ms: 0.0869
+  type: 'test'
+  ...
+# Subtest: refundQuote: 7 days minus 1ms: 40%
+ok 4 - refundQuote: 7 days minus 1ms: 40%
+  ---
+  duration_ms: 0.0788
+  type: 'test'
+  ...
+# Subtest: refundQuote: 5 days: 40%
+ok 5 - refundQuote: 5 days: 40%
+  ---
+  duration_ms: 0.0803
+  type: 'test'
+  ...
+# Subtest: refundQuote: 3 days plus 1ms: 40%
+ok 6 - refundQuote: 3 days plus 1ms: 40%
+  ---
+  duration_ms: 0.0747
+  type: 'test'
+  ...
+# Subtest: refundQuote: exactly 3 days allowed
+ok 7 - refundQuote: exactly 3 days allowed
+  ---
+  duration_ms: 0.0747
+  type: 'test'
+  ...
+# Subtest: refundQuote: 3 days minus 1ms denied
+ok 8 - refundQuote: 3 days minus 1ms denied
+  ---
+  duration_ms: 0.0834
+  type: 'test'
+  ...
+# Subtest: refundQuote: at start denied
+ok 9 - refundQuote: at start denied
+  ---
+  duration_ms: 0.2046
+  type: 'test'
+  ...
+# Subtest: refundQuote: after start denied
+ok 10 - refundQuote: after start denied
+  ---
+  duration_ms: 0.0775
+  type: 'test'
+  ...
+# Subtest: refundQuote: full refund before start
+ok 11 - refundQuote: full refund before start
+  ---
+  duration_ms: 0.0751
+  type: 'test'
+  ...
+# Subtest: refundQuote: full refund after start
+ok 12 - refundQuote: full refund after start
+  ---
+  duration_ms: 0.0721
+  type: 'test'
+  ...
+# Subtest: refundQuote: one cent 20% rounds down
+ok 13 - refundQuote: one cent 20% rounds down
+  ---
+  duration_ms: 0.0746
+  type: 'test'
+  ...
+# Subtest: refundQuote: three cents 20% rounds up
+ok 14 - refundQuote: three cents 20% rounds up
+  ---
+  duration_ms: 0.07
+  type: 'test'
+  ...
+# Subtest: refundQuote: two cents 40% rounds up
+ok 15 - refundQuote: two cents 40% rounds up
+  ---
+  duration_ms: 0.0708
+  type: 'test'
+  ...
+# Subtest: refundQuote: price upper bound
+ok 16 - refundQuote: price upper bound
+  ---
+  duration_ms: 0.072
+  type: 'test'
+  ...
+# Subtest: refundQuote: pending denied even with full refund
+ok 17 - refundQuote: pending denied even with full refund
+  ---
+  duration_ms: 0.0738
+  type: 'test'
+  ...
+# Subtest: refundQuote: waiting denied even with full refund
+ok 18 - refundQuote: waiting denied even with full refund
+  ---
+  duration_ms: 0.0726
+  type: 'test'
+  ...
+# Subtest: refundQuote: closed denied even with full refund
+ok 19 - refundQuote: closed denied even with full refund
+  ---
+  duration_ms: 0.0882
+  type: 'test'
+  ...
+# Subtest: refundQuote: cancelled denied even with full refund
+ok 20 - refundQuote: cancelled denied even with full refund
+  ---
+  duration_ms: 0.0795
+  type: 'test'
+  ...
+# Subtest: refundQuote: refunded denied even with full refund
+ok 21 - refundQuote: refunded denied even with full refund
+  ---
+  duration_ms: 0.0918
+  type: 'test'
+  ...
+# Subtest: refundQuote: checked_in denied even with full refund
+ok 22 - refundQuote: checked_in denied even with full refund
+  ---
+  duration_ms: 0.0735
+  type: 'test'
+  ...
+# Subtest: refundQuote: redeemed denied even with full refund
+ok 23 - refundQuote: redeemed denied even with full refund
+  ---
+  duration_ms: 0.0694
+  type: 'test'
+  ...
+# Subtest: refundQuote: absent denied even with full refund
+ok 24 - refundQuote: absent denied even with full refund
+  ---
+  duration_ms: 0.079
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 227.9385
+# start of coverage report
+# ---------------------------------------------------------------------------------------------------------------------------
+# file              | line % | branch % | funcs % | uncovered lines
+# ---------------------------------------------------------------------------------------------------------------------------
+# ..                |        |          |         | 
+#  lab3             |        |          |         | 
+#   src             |        |          |         | 
+#    auth.mjs       |  22.70 |   100.00 |    0.00 | 15-44 48-64 68-80 84-87 91-112 116-132 136-137 141-161
+#    database.mjs   |  88.55 |   100.00 |    0.00 | 145-153 157-166
+#    errors.mjs     |  28.57 |   100.00 |    0.00 | 4-8 12-15 18-26 29-33 36-42
+#    events.mjs     |   7.95 |   100.00 |    0.00 | 4-41 45-66 70-91 95-124 128-150 154-220 224-242 246-351 355-363
+#    operations.mjs |   9.61 |   100.00 |    0.00 | 6-15 19-75 79-105 109-154 158-184 188-227
+#    queries.mjs    |  17.44 |   100.00 |    0.00 | 15-23 27-62 66-117 121-130 134-138 142-164 168-193
+#    security.mjs   |  26.53 |   100.00 |    0.00 | 6-9 12-22 25-34 37-38 41-49
+#    support.mjs    |  24.04 |   100.00 |    0.00 | 6-20 24-26 30-37 41-48 52-59 63-74 78-102
+#    system.mjs     |  31.07 |   100.00 |    0.00 | 14-16 19-20 23-24 27-28 31-92
+#    trading.mjs    |  22.85 |   100.00 |    9.09 | 14-21 25-87 91-93 97-118 122-148 152-170 174-189 212-219 223-244 248-265
+# test              |        |          |         | 
+#  helpers.mjs      |  28.89 |    50.00 |    0.00 | 12-21 24-45
+#  unit.test.mjs    | 100.00 |   100.00 |  100.00 | 
+# ---------------------------------------------------------------------------------------------------------------------------
+# all files         |  26.18 |    96.77 |    6.76 | 
+# ---------------------------------------------------------------------------------------------------------------------------
+# end of coverage report

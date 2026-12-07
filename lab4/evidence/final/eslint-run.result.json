@@ -1,0 +1,12 @@
+{
+  "name": "eslint-run",
+  "command": [
+    "node",
+    "scripts/eslint-analysis.mjs"
+  ],
+  "started": "2026-12-07T02:50:48.437Z",
+  "finished": "2026-12-07T02:50:50.346Z",
+  "exitCode": 0,
+  "signal": null,
+  "error": null
+}

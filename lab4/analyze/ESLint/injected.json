@@ -1,0 +1,65 @@
+[
+  {
+    "mutation": "null-dereference",
+    "target": "src/events.mjs",
+    "reports": [
+      {
+        "file": "src/events.mjs",
+        "messages": [],
+        "errorCount": 0,
+        "warningCount": 0
+      }
+    ]
+  },
+  {
+    "mutation": "duplicate-charge",
+    "target": "src/trading.mjs",
+    "reports": [
+      {
+        "file": "src/trading.mjs",
+        "messages": [],
+        "errorCount": 0,
+        "warningCount": 0
+      }
+    ]
+  },
+  {
+    "mutation": "undefined-name",
+    "target": "src/queries.mjs",
+    "reports": [
+      {
+        "file": "src/queries.mjs",
+        "messages": [
+          {
+            "ruleId": "no-unused-vars",
+            "severity": 2,
+            "message": "'occupied' is assigned a value but never used.",
+            "line": 17,
+            "column": 11,
+            "messageId": "unusedVar",
+            "endLine": 17,
+            "endColumn": 19,
+            "suggestions": [
+              {
+                "messageId": "removeVar",
+                "data": {
+                  "varName": "occupied"
+                },
+                "fix": {
+                  "range": [
+                    874,
+                    1082
+                  ],
+                  "text": ""
+                },
+                "desc": "Remove unused variable 'occupied'."
+              }
+            ]
+          }
+        ],
+        "errorCount": 1,
+        "warningCount": 0
+      }
+    ]
+  }
+]

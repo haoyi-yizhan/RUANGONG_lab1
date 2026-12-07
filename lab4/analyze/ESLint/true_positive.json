@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ES-TP1",
+    "CWE": "CWE-457",
+    "name": "no-undef",
+    "File": "lab3/src/queries.mjs",
+    "Line": 23,
+    "At": "'occupiedSeats' is not defined.",
+    "evidence": "analyze/ESLint/injected-final.json; analyze/mutation-results.json",
+    "adjudication": "植入occupiedSeats未定义；实际执行抛ReferenceError。",
+    "scope": "isolated injection"
+  },
+  {
+    "id": "ES-TP2",
+    "CWE": "CWE-563",
+    "name": "no-useless-assignment",
+    "File": "lab3/scripts/count-lines.mjs",
+    "Line": 40,
+    "At": "The value assigned to 'text' is not used in subsequent statements.",
+    "evidence": "analyze/ESLint/recommended-first-scan.json",
+    "adjudication": "赋值后立即break，该局部值未再使用；属于真实死赋值/维护问题，不是业务失败。",
+    "scope": "baseline"
+  }
+]

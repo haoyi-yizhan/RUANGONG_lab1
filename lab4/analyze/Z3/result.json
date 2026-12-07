@@ -1,0 +1,58 @@
+{
+  "tool": "Z3",
+  "version": "4.15.4",
+  "results": [
+    {
+      "name": "refund range and money conservation",
+      "result": "unsat",
+      "expected": "unsat",
+      "counterexample": null
+    },
+    {
+      "name": "serialized reservation cannot oversell",
+      "result": "unsat",
+      "expected": "unsat",
+      "counterexample": null
+    },
+    {
+      "name": "injected availability >= 0 allows oversell",
+      "result": "sat",
+      "expected": "sat",
+      "counterexample": {
+        "occupied": "1",
+        "capacity": "1"
+      }
+    },
+    {
+      "name": "injected refund plus fee violates conservation",
+      "result": "sat",
+      "expected": "sat",
+      "counterexample": {
+        "paid": "2",
+        "until": "259200000"
+      }
+    },
+    {
+      "name": "ORDER BY sequence ASC selects FIFO head (two waiters)",
+      "result": "unsat",
+      "expected": "unsat",
+      "counterexample": null
+    },
+    {
+      "name": "injected descending queue selects later waiter",
+      "result": "sat",
+      "expected": "sat",
+      "counterexample": {
+        "second_sequence": "2",
+        "first_sequence": "1",
+        "selected_sequence": "2"
+      }
+    }
+  ],
+  "translation": {
+    "refund": "trading.mjs/refundQuote: integer cents, 20/40 percent, floor((paid*percent+50)/100)",
+    "inventory": "queries.mjs/remaining and trading.mjs/createOrder; serialized synchronous BEGIN IMMEDIATE",
+    "fifo": "trading.mjs/promoteInternal ORDER BY w.sequence LIMIT 1, abstracted to two waiting orders"
+  },
+  "limits": "Manually translated mathematical model. No automatic verification of JS runtime, HTTP, SQLite implementation, all program paths, or wall-clock arithmetic."
+}

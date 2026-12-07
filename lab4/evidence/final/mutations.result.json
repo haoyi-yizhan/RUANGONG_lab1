@@ -1,0 +1,12 @@
+{
+  "name": "mutations",
+  "command": [
+    "node",
+    "scripts/mutations.mjs"
+  ],
+  "started": "2026-12-07T02:51:23.911Z",
+  "finished": "2026-12-07T02:51:32.839Z",
+  "exitCode": 0,
+  "signal": null,
+  "error": null
+}

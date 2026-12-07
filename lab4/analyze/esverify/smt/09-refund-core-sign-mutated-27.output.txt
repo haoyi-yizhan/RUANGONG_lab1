@@ -1,0 +1,289 @@
+sat
+(model 
+  ;; universe for Obj:
+  ;;   Obj!val!4 Obj!val!1 Obj!val!3 Obj!val!5 Obj!val!6 Obj!val!2 Obj!val!0 
+  ;; -----------
+  ;; definitions for universe elements:
+  (declare-fun Obj!val!4 () Obj)
+  (declare-fun Obj!val!1 () Obj)
+  (declare-fun Obj!val!3 () Obj)
+  (declare-fun Obj!val!5 () Obj)
+  (declare-fun Obj!val!6 () Obj)
+  (declare-fun Obj!val!2 () Obj)
+  (declare-fun Obj!val!0 () Obj)
+  ;; cardinality constraint:
+  (forall ((x Obj))
+          (or (= x Obj!val!4)
+              (= x Obj!val!1)
+              (= x Obj!val!3)
+              (= x Obj!val!5)
+              (= x Obj!val!6)
+              (= x Obj!val!2)
+              (= x Obj!val!0)))
+  ;; -----------
+  ;; universe for Func:
+  ;;   Func!val!5 Func!val!4 Func!val!1 Func!val!0 Func!val!7 Func!val!8 Func!val!9 Func!val!6 Func!val!3 Func!val!2 Func!val!10 
+  ;; -----------
+  ;; definitions for universe elements:
+  (declare-fun Func!val!5 () Func)
+  (declare-fun Func!val!4 () Func)
+  (declare-fun Func!val!1 () Func)
+  (declare-fun Func!val!0 () Func)
+  (declare-fun Func!val!7 () Func)
+  (declare-fun Func!val!8 () Func)
+  (declare-fun Func!val!9 () Func)
+  (declare-fun Func!val!6 () Func)
+  (declare-fun Func!val!3 () Func)
+  (declare-fun Func!val!2 () Func)
+  (declare-fun Func!val!10 () Func)
+  ;; cardinality constraint:
+  (forall ((x Func))
+          (or (= x Func!val!5)
+              (= x Func!val!4)
+              (= x Func!val!1)
+              (= x Func!val!0)
+              (= x Func!val!7)
+              (= x Func!val!8)
+              (= x Func!val!9)
+              (= x Func!val!6)
+              (= x Func!val!3)
+              (= x Func!val!2)
+              (= x Func!val!10)))
+  ;; -----------
+  (define-fun v__tmp_0 () JSVal
+    (jsfun Func!val!0))
+  (define-fun v_startsAt () JSVal
+    (jsint 604811640))
+  (define-fun v_Math () JSVal
+    (jsobj Obj!val!3))
+  (define-fun h_1 () (Array Loc JSVal)
+    (_ as-array k!12))
+  (define-fun v_fee () JSVal
+    (jsint 2))
+  (define-fun v__tmp_13 () JSVal
+    (jsint 2))
+  (define-fun v__tmp_5 () JSVal
+    (jsobj Obj!val!3))
+  (define-fun v_percent () JSVal
+    (jsint 20))
+  (define-fun v_parseInt () JSVal
+    (jsfun Func!val!3))
+  (define-fun v__tmp_4 () JSVal
+    (jsfun Func!val!8))
+  (define-fun v__tmp_1 () JSVal
+    (jsobj Obj!val!2))
+  (define-fun v__tmp_6 () JSVal
+    (jsfun Func!val!10))
+  (define-fun v__tmp_2 () JSVal
+    (jsfun Func!val!2))
+  (define-fun v__tmp_8 () JSVal
+    (jsobj Obj!val!5))
+  (define-fun v_refundQuote () JSVal
+    (jsfun Func!val!1))
+  (define-fun v_Number () JSVal
+    (jsobj Obj!val!2))
+  (define-fun v_until () JSVal
+    (jsint 604809334))
+  (define-fun v__this_10 () JSVal
+    (jsint 16))
+  (define-fun v_Array.slice () JSVal
+    (jsfun Func!val!4))
+  (define-fun v_order () JSVal
+    (jsobj Obj!val!6))
+  (define-fun v__tmp_3 () JSVal
+    (jsfun Func!val!9))
+  (define-fun v_alert () JSVal
+    (jsfun Func!val!5))
+  (define-fun v__tmp_9 () JSVal
+    (jsint 12))
+  (define-fun v__tmp_7 () JSVal
+    (jsobj Obj!val!4))
+  (define-fun v_now () JSVal
+    (jsint 2306))
+  (define-fun v__tmp_10 () JSVal
+    (jsint 13))
+  (define-fun h_2 () (Array Loc JSVal)
+    (_ as-array k!12))
+  (define-fun v__tmp_11 () JSVal
+    (jsobj Obj!val!5))
+  (define-fun v_String.substr () JSVal
+    (jsfun Func!val!7))
+  (define-fun v_console () JSVal
+    (jsobj Obj!val!4))
+  (define-fun v_String.substring () JSVal
+    (jsfun Func!val!6))
+  (define-fun k!6 ((x!0 String)) Bool
+    (ite (= x!0 "length") false
+    (ite (= x!0 "_str_") false
+    (ite (= x!0 "log") true
+      false))))
+  (define-fun eff1 ((x!0 JSVal) (x!1 (Array Loc JSVal)) (x!2 JSVal) (x!3 JSVal)) (Array Loc
+         JSVal)
+    (ite (and (= x!0 (jsfun Func!val!8))
+              (= x!1 (_ as-array k!12))
+              (= x!2 (jsobj Obj!val!3))
+              (= x!3 (jsreal (/ 21.0 10.0))))
+      (_ as-array k!12)
+      (_ as-array k!12)))
+  (define-fun k!11 ((x!0 String)) Bool
+    false)
+  (define-fun app3 ((x!0 JSVal)
+   (x!1 (Array Loc JSVal))
+   (x!2 JSVal)
+   (x!3 JSVal)
+   (x!4 JSVal)
+   (x!5 JSVal)) JSVal
+    (ite (and (= x!0 (jsfun Func!val!1))
+              (= x!1 (_ as-array k!12))
+              (= x!2 (jsint 16))
+              (= x!3 (jsobj Obj!val!6))
+              (= x!4 (jsint 604811640))
+              (= x!5 (jsint 2306)))
+      (jsobj Obj!val!5)
+      (jsobj Obj!val!5)))
+  (define-fun k!0 ((x!0 String)) Bool
+    (ite (= x!0 "length") false
+    (ite (= x!0 "state") true
+    (ite (= x!0 "full_refund") true
+    (ite (= x!0 "paid_cents") true
+    (ite (= x!0 "_str_") false
+      false))))))
+  (define-fun k!5 ((x!0 String)) Bool
+    (ite (= x!0 "random") true
+    (ite (= x!0 "trunc") true
+    (ite (= x!0 "length") false
+    (ite (= x!0 "max") true
+    (ite (= x!0 "_str_") false
+      false))))))
+  (define-fun k!10 ((x!0 String)) Bool
+    (ite (= x!0 "length") false
+    (ite (= x!0 "refundCents") true
+    (ite (= x!0 "feeCents") true
+    (ite (= x!0 "_str_") false
+    (ite (= x!0 "allowed") true
+      false))))))
+  (define-fun objproperties ((x!0 Obj)) (Array String Bool)
+    (ite (= x!0 Obj!val!6) (_ as-array k!0)
+    (ite (= x!0 Obj!val!2) (_ as-array k!2)
+    (ite (= x!0 Obj!val!5) (_ as-array k!14)
+    (ite (= x!0 Obj!val!3) (_ as-array k!5)
+    (ite (= x!0 Obj!val!4) (_ as-array k!6)
+    (ite (= x!0 Obj!val!0) (_ as-array k!7)
+    (ite (= x!0 Obj!val!1) (_ as-array k!11)
+      (_ as-array k!0)))))))))
+  (define-fun k!4 ((x!0 String)) Bool
+    (ite (= x!0 "random") true
+    (ite (= x!0 "trunc") true
+    (ite (= x!0 "length") false
+    (ite (= x!0 "_str_") false
+      false)))))
+  (define-fun k!9 ((x!0 String)) Bool
+    (ite (= x!0 "length") false
+    (ite (= x!0 "refundCents") true
+    (ite (= x!0 "feeCents") true
+    (ite (= x!0 "_str_") false
+      false)))))
+  (define-fun k!12 ((x!0 Loc)) JSVal
+    (jsint 15))
+  (define-fun k!14 ((x!0 String)) Bool
+    (ite (= x!0 "refundCents") true
+    (ite (= x!0 "length") false
+    (ite (= x!0 "percent") true
+    (ite (= x!0 "feeCents") true
+    (ite (= x!0 "_str_") false
+    (ite (= x!0 "allowed") true
+      false)))))))
+  (define-fun objfield ((x!0 Obj) (x!1 String)) JSVal
+    (ite (and (= x!0 Obj!val!6) (= x!1 "paid_cents")) (jsint 8)
+    (ite (and (= x!0 Obj!val!2) (= x!1 "isInteger")) (jsfun Func!val!0)
+    (ite (and (= x!0 Obj!val!3) (= x!1 "max")) (jsfun Func!val!2)
+    (ite (and (= x!0 Obj!val!3) (= x!1 "random")) (jsfun Func!val!9)
+    (ite (and (= x!0 Obj!val!3) (= x!1 "trunc")) (jsfun Func!val!8)
+    (ite (and (= x!0 Obj!val!4) (= x!1 "log")) (jsfun Func!val!10)
+    (ite (and (= x!0 Obj!val!6) (= x!1 "state")) (jsstr "issued")
+    (ite (and (= x!0 Obj!val!6) (= x!1 "full_refund")) (jsbool false)
+    (ite (and (= x!0 Obj!val!5) (= x!1 "percent")) (jsint 20)
+    (ite (and (= x!0 Obj!val!5) (= x!1 "allowed")) (jsbool true)
+    (ite (and (= x!0 Obj!val!5) (= x!1 "feeCents")) (jsint 2)
+    (ite (and (= x!0 Obj!val!5) (= x!1 "refundCents")) (jsint 10)
+      (jsint 8))))))))))))))
+  (define-fun k!3 ((x!0 String)) Bool
+    (ite (= x!0 "length") false
+    (ite (= x!0 "trunc") true
+    (ite (= x!0 "_str_") false
+      false))))
+  (define-fun pre1 ((x!0 JSVal) (x!1 (Array Loc JSVal)) (x!2 JSVal) (x!3 JSVal)) Bool
+    (ite (and (= x!0 (jsfun Func!val!0))
+              (= x!1 (_ as-array k!12))
+              (= x!2 (jsobj Obj!val!3))
+              (= x!3 (jsreal (/ 21.0 10.0))))
+      true
+    (ite (and (= x!0 (jsfun Func!val!8))
+              (= x!1 (_ as-array k!12))
+              (= x!2 (jsobj Obj!val!3))
+              (= x!3 (jsreal (/ 21.0 10.0))))
+      true
+    (ite (and (= x!0 (jsfun Func!val!10))
+              (= x!1 (_ as-array k!12))
+              (= x!2 (jsobj Obj!val!3))
+              (= x!3 (jsreal (/ 21.0 10.0))))
+      true
+    (ite (and (= x!0 (jsfun Func!val!5))
+              (= x!1 (_ as-array k!12))
+              (= x!2 (jsobj Obj!val!3))
+              (= x!3 (jsreal (/ 21.0 10.0))))
+      true
+      true)))))
+  (define-fun k!8 ((x!0 String)) Bool
+    (ite (= x!0 "refundCents") true
+    (ite (= x!0 "length") false
+    (ite (= x!0 "_str_") false
+      false))))
+  (define-fun k!13 ((x!0 String)) Bool
+    (ite (= x!0 "length") false
+    (ite (= x!0 "refundCents") true
+    (ite (= x!0 "percent") true
+    (ite (= x!0 "feeCents") true
+    (ite (= x!0 "_str_") false
+      false))))))
+  (define-fun k!2 ((x!0 String)) Bool
+    (ite (= x!0 "length") false
+    (ite (= x!0 "isInteger") true
+    (ite (= x!0 "_str_") false
+      false))))
+  (define-fun app1 ((x!0 JSVal) (x!1 (Array Loc JSVal)) (x!2 JSVal) (x!3 JSVal)) JSVal
+    (ite (and (= x!0 (jsfun Func!val!8))
+              (= x!1 (_ as-array k!12))
+              (= x!2 (jsobj Obj!val!3))
+              (= x!3 (jsreal (/ 21.0 10.0))))
+      (jsint 2)
+      (jsint 2)))
+  (define-fun k!7 ((x!0 String)) Bool
+    false)
+  (define-fun post1 ((x!0 JSVal) (x!1 (Array Loc JSVal)) (x!2 JSVal) (x!3 JSVal)) Bool
+    (ite (and (= x!0 (jsfun Func!val!0))
+              (= x!1 (_ as-array k!12))
+              (= x!2 (jsobj Obj!val!3))
+              (= x!3 (jsreal (/ 21.0 10.0))))
+      false
+    (ite (and (= x!0 (jsfun Func!val!8))
+              (= x!1 (_ as-array k!12))
+              (= x!2 (jsobj Obj!val!3))
+              (= x!3 (jsreal (/ 21.0 10.0))))
+      true
+    (ite (and (= x!0 (jsfun Func!val!10))
+              (= x!1 (_ as-array k!12))
+              (= x!2 (jsobj Obj!val!3))
+              (= x!3 (jsreal (/ 21.0 10.0))))
+      false
+    (ite (and (= x!0 (jsfun Func!val!5))
+              (= x!1 (_ as-array k!12))
+              (= x!2 (jsobj Obj!val!3))
+              (= x!3 (jsreal (/ 21.0 10.0))))
+      false
+      false)))))
+  (define-fun k!1 ((x!0 String)) Bool
+    (ite (= x!0 "length") false
+    (ite (= x!0 "_str_") false
+      false)))
+)

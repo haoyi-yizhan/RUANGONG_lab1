@@ -1,0 +1,25 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
+  "vcs": { "enabled": false },
+  "formatter": { "enabled": false },
+  "assist": { "enabled": false },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "none",
+      "correctness": {
+        "noUndeclaredVariables": "error",
+        "noUnreachable": "error",
+        "noConstantCondition": "error",
+        "noUnsafeFinally": "error",
+        "noUnreachableSuper": "error"
+      },
+      "suspicious": {
+        "noDuplicateObjectKeys": "error",
+        "noSelfCompare": "error",
+        "noDoubleEquals": "error"
+      },
+      "security": { "noGlobalEval": "error" }
+    }
+  }
+}

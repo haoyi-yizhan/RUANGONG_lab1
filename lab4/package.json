@@ -1,0 +1,26 @@
+{
+  "name": "ticketing-lab4-verification",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:unit": "node --test --experimental-test-coverage test/unit.test.mjs",
+    "test:integration": "node --test test/integration.test.mjs",
+    "test:regression": "node --test test/regression.test.mjs",
+    "fuzz": "node scripts/fuzz.mjs",
+    "analyze:eslint": "node scripts/eslint-analysis.mjs",
+    "analyze:biome": "node scripts/biome-analysis.mjs",
+    "formal": "node scripts/esverify-formal.cjs --core-only",
+    "formal:supplement": "python scripts/formal.py",
+    "verify": "node scripts/verify.mjs"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "esverify": "0.26.6",
+    "fast-check": "4.11.0"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

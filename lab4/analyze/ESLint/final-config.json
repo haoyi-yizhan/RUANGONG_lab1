@@ -1,0 +1,20 @@
+{
+  "noUndef": [
+    2,
+    {
+      "typeof": false
+    }
+  ],
+  "probe": [
+    {
+      "ruleId": "no-undef",
+      "severity": 2,
+      "message": "'MISSING_LAB4' is not defined.",
+      "line": 1,
+      "column": 34,
+      "messageId": "undef",
+      "endLine": 1,
+      "endColumn": 46
+    }
+  ]
+}

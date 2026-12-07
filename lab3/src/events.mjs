@@ -2,7 +2,11 @@ import { randomUUID } from 'node:crypto';
 import { ensure, integer, text, timestamp } from './errors.mjs';
 
 function sessionInput(input, now) {
-  ensure(input && typeof input === 'object', 'INVALID_INPUT', '场次数据缺失');
+  ensure(
+    input && typeof input === 'object' && !Array.isArray(input),
+    'INVALID_INPUT',
+    '场次数据应为对象',
+  );
   const startsAt = timestamp(input.startsAt, '开始时间');
   const endsAt = timestamp(input.endsAt, '结束时间');
   const saleAt = timestamp(input.saleAt, '起售时间');
@@ -19,6 +23,11 @@ function sessionInput(input, now) {
   );
   const names = new Set();
   const tiers = input.tiers.map((tier) => {
+    ensure(
+      tier && typeof tier === 'object' && !Array.isArray(tier),
+      'INVALID_INPUT',
+      '票档数据应为对象',
+    );
     const name = text(tier.name, '票档名称', 50);
     ensure(!names.has(name), 'DUPLICATE_TIER', '同一场次票档名称不可重复');
     names.add(name);
@@ -170,6 +179,11 @@ export const eventMethods = {
       const ids = new Set();
       payload = {
         sessions: input.sessions.map((row) => {
+          ensure(
+            row && typeof row === 'object' && !Array.isArray(row),
+            'INVALID_INPUT',
+            '改期场次数据应为对象',
+          );
           const old = sessions.find((session) => session.id === row.id);
           ensure(old && !ids.has(row.id), 'INVALID_SESSION', '场次不存在或重复');
           ids.add(row.id);
@@ -323,6 +337,12 @@ export const eventMethods = {
         'pending',
         approved ? 'approved' : 'rejected',
       );
+      this.audit(actorId, 'review_decision', 'event', event.id, 'pending', {
+        reviewId,
+        kind: row.kind,
+        status: approved ? 'approved' : 'rejected',
+        reason: explanation,
+      });
       this.notify(
         event.organizer_id,
         `活动「${event.title}」申请${approved ? '通过' : `驳回：${explanation}`}。`,

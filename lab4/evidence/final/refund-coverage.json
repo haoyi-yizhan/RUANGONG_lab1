@@ -1,0 +1,76 @@
+{
+  "engine": "V8 via NODE_V8_COVERAGE",
+  "target": "tradingMethods.refundQuote",
+  "cases": 24,
+  "coveredNonblankLines": 18,
+  "totalNonblankLines": 18,
+  "linePercent": 100,
+  "uncoveredRelativeLines": [],
+  "rawFunctionRanges": {
+    "functionName": "refundQuote",
+    "ranges": [
+      {
+        "startOffset": 7194,
+        "endOffset": 7883,
+        "count": 24
+      },
+      {
+        "startOffset": 7260,
+        "endOffset": 7352,
+        "count": 8
+      },
+      {
+        "startOffset": 7352,
+        "endOffset": 7423,
+        "count": 16
+      },
+      {
+        "startOffset": 7423,
+        "endOffset": 7441,
+        "count": 14
+      },
+      {
+        "startOffset": 7443,
+        "endOffset": 7539,
+        "count": 3
+      },
+      {
+        "startOffset": 7539,
+        "endOffset": 7579,
+        "count": 13
+      },
+      {
+        "startOffset": 7579,
+        "endOffset": 7582,
+        "count": 2
+      },
+      {
+        "startOffset": 7583,
+        "endOffset": 7610,
+        "count": 11
+      },
+      {
+        "startOffset": 7601,
+        "endOffset": 7605,
+        "count": 4
+      },
+      {
+        "startOffset": 7606,
+        "endOffset": 7610,
+        "count": 7
+      },
+      {
+        "startOffset": 7833,
+        "endOffset": 7847,
+        "count": 2
+      },
+      {
+        "startOffset": 7848,
+        "endOffset": 7869,
+        "count": 11
+      }
+    ],
+    "isBlockCoverage": true
+  },
+  "scope": "One real function only; whole trading.mjs file is not 100% covered."
+}

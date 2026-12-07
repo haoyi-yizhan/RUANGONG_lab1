@@ -1,0 +1,35 @@
+[
+  {
+    "file": "src/diagnostic-probe.mjs",
+    "messages": [
+      {
+        "ruleId": "no-unused-vars",
+        "severity": 2,
+        "message": "'context' is defined but never used. Allowed unused args must match /^_/u.",
+        "line": 1,
+        "column": 33,
+        "messageId": "unusedVar",
+        "endLine": 1,
+        "endColumn": 40,
+        "suggestions": [
+          {
+            "messageId": "removeVar",
+            "data": {
+              "varName": "context"
+            },
+            "fix": {
+              "range": [
+                32,
+                39
+              ],
+              "text": ""
+            },
+            "desc": "Remove unused variable 'context'."
+          }
+        ]
+      }
+    ],
+    "errorCount": 1,
+    "warningCount": 0
+  }
+]

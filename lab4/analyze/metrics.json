@@ -1,0 +1,36 @@
+{
+  "definition": "Selected report false discovery proportion FP/(TP+FP), not classical FPR=FP/(FP+TN). TN not measured.",
+  "ESLint": {
+    "TP": 2,
+    "FP": 3,
+    "selected": 5,
+    "FP_share": 0.6
+  },
+  "ChatGPT": {
+    "confirmedFindings": 3,
+    "rejectedHypotheses": 2,
+    "FP_share": null,
+    "reason": "No independently preserved original model output for the rejected hypotheses; do not estimate a model false-report rate."
+  },
+  "esverify": {
+    "TP": 2,
+    "FP": 0,
+    "selected": 2,
+    "FP_share": 0.0
+  },
+  "Biome": {
+    "TP": 3,
+    "FP": 1,
+    "selected": 4,
+    "FP_share": 0.25,
+    "scope": "isolated fixtures; eval diagnostic is a correct policy match, not proof of code injection"
+  },
+  "Z3_supplement": {
+    "TP": 3,
+    "FP": 0,
+    "selected": 3,
+    "FP_share": 0.0,
+    "scope": "manual models only; not a separate primary tool"
+  },
+  "limits": "Small intentionally selected samples and different scopes, not a general ranking or detection probability."
+}

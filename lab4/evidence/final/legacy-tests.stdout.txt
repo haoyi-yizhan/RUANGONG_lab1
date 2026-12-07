@@ -1,0 +1,212 @@
+TAP version 13
+# (node:9180) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: registration protects credentials, prevents duplicate identities and supports recovery
+ok 1 - registration protects credentials, prevents duplicate identities and supports recovery
+  ---
+  duration_ms: 1758.2457
+  type: 'test'
+  ...
+# Subtest: payment is idempotent and unique real-name purchases are enforced
+ok 2 - payment is idempotent and unique real-name purchases are enforced
+  ---
+  duration_ms: 408.6965
+  type: 'test'
+  ...
+# Subtest: payment expires at 180 seconds and releases inventory
+ok 3 - payment expires at 180 seconds and releases inventory
+  ---
+  duration_ms: 410.5437
+  type: 'test'
+  ...
+# Subtest: refund advances waitlist in FIFO order and withdrawal returns full prepayment
+ok 4 - refund advances waitlist in FIFO order and withdrawal returns full prepayment
+  ---
+  duration_ms: 641.6232
+  type: 'test'
+  ...
+# Subtest: refund boundary at 7 days
+ok 5 - refund boundary at 7 days
+  ---
+  duration_ms: 484.633
+  type: 'test'
+  ...
+# Subtest: refund boundary at 3 days
+ok 6 - refund boundary at 3 days
+  ---
+  duration_ms: 623.1261
+  type: 'test'
+  ...
+# Subtest: refund boundary at 2.999999988425926 days
+ok 7 - refund boundary at 2.999999988425926 days
+  ---
+  duration_ms: 419.4059
+  type: 'test'
+  ...
+# Subtest: review and order access enforce roles; banning blocks login and operations
+ok 8 - review and order access enforce roles; banning blocks login and operations
+  ---
+  duration_ms: 602.7463
+  type: 'test'
+  ...
+# Subtest: cancellation remains subject to review and refunds paid and waiting orders in full
+ok 9 - cancellation remains subject to review and refunds paid and waiting orders in full
+  ---
+  duration_ms: 480.2253
+  type: 'test'
+  ...
+# Subtest: an interrupted refund rolls back its payment and ticket state together
+ok 10 - an interrupted refund rolls back its payment and ticket state together
+  ---
+  duration_ms: 442.0886
+  type: 'test'
+  ...
+# Subtest: unverified HTTP buyer cannot buy or prepay waitlist even with a name and forged verification
+ok 11 - unverified HTTP buyer cannot buy or prepay waitlist even with a name and forged verification
+  ---
+  duration_ms: 846.891
+  type: 'test'
+  ...
+# Subtest: 50 simultaneous HTTP purchases reserve one seat and queue the other 49
+ok 12 - 50 simultaneous HTTP purchases reserve one seat and queue the other 49
+  ---
+  duration_ms: 10101.5585
+  type: 'test'
+  ...
+# Subtest: approved reschedule updates the session and grants a full refund
+ok 13 - approved reschedule updates the session and grants a full refund
+  ---
+  duration_ms: 719.4126
+  type: 'test'
+  ...
+# Subtest: unverified purchase is rejected; failed payment can retry and timeout promotes the waitlist
+ok 14 - unverified purchase is rejected; failed payment can retry and timeout promotes the waitlist
+  ---
+  duration_ms: 1078.9677
+  type: 'test'
+  ...
+# Subtest: waitlist deadline refunds prepayment
+ok 15 - waitlist deadline refunds prepayment
+  ---
+  duration_ms: 813.3928
+  type: 'test'
+  ...
+# Subtest: check-in rejects invalid, closed, wrong identity, cancelled and repeated tickets; completion marks attendance and absence
+ok 16 - check-in rejects invalid, closed, wrong identity, cancelled and repeated tickets; completion marks attendance and absence
+  ---
+  duration_ms: 1285.7901
+  type: 'test'
+  ...
+# Subtest: roster excludes identity numbers, respects ownership, and audit is immutable
+ok 17 - roster excludes identity numbers, respects ownership, and audit is immutable
+  ---
+  duration_ms: 1363.8264
+  type: 'test'
+  ...
+# Subtest: a refunded attendee can buy again and published events cannot be resubmitted for price changes
+ok 18 - a refunded attendee can buy again and published events cannot be resubmitted for price changes
+  ---
+  duration_ms: 1148.8592
+  type: 'test'
+  ...
+# Subtest: scheduled event automatically publishes and same user can purchase different sessions
+ok 19 - scheduled event automatically publishes and same user can purchase different sessions
+  ---
+  duration_ms: 1046.1197
+  type: 'test'
+  ...
+# Subtest: process termination rolls back an uncommitted order after reopening the database
+ok 20 - process termination rolls back an uncommitted order after reopening the database
+  ---
+  duration_ms: 597.6275
+  type: 'test'
+  ...
+# Subtest: downtime replays pending expiry before waitlist deadline, then marks the promoted ticket absent
+ok 21 - downtime replays pending expiry before waitlist deadline, then marks the promoted ticket absent
+  ---
+  duration_ms: 1594.8774
+  type: 'test'
+  ...
+# Subtest: approved reschedule handles tickets already checked in
+ok 22 - approved reschedule handles tickets already checked in
+  ---
+  duration_ms: 1331.2956
+  type: 'test'
+  ...
+# Subtest: approved cancel handles tickets already checked in
+ok 23 - approved cancel handles tickets already checked in
+  ---
+  duration_ms: 762.4074
+  type: 'test'
+  ...
+# Subtest: purchased statistics count distinct attendees with issued tickets, excluding withdrawn waitlist entries
+ok 24 - purchased statistics count distinct attendees with issued tickets, excluding withdrawn waitlist entries
+  ---
+  duration_ms: 554.9109
+  type: 'test'
+  ...
+# Subtest: order presentation includes viewer and session data and live FIFO queue positions
+ok 25 - order presentation includes viewer and session data and live FIFO queue positions
+  ---
+  duration_ms: 868.8831
+  type: 'test'
+  ...
+# Subtest: refund preview matches actual refund at 8 days
+ok 26 - refund preview matches actual refund at 8 days
+  ---
+  duration_ms: 428.5458
+  type: 'test'
+  ...
+# Subtest: refund preview matches actual refund at 7 days
+ok 27 - refund preview matches actual refund at 7 days
+  ---
+  duration_ms: 476.7797
+  type: 'test'
+  ...
+# Subtest: refund preview matches actual refund at 3 days
+ok 28 - refund preview matches actual refund at 3 days
+  ---
+  duration_ms: 440.9082
+  type: 'test'
+  ...
+# Subtest: refund preview matches actual refund at 2.999999988425926 days
+ok 29 - refund preview matches actual refund at 2.999999988425926 days
+  ---
+  duration_ms: 540.3771
+  type: 'test'
+  ...
+# Subtest: theme and available filters respect matching theme, sale window, deadline and inventory
+ok 30 - theme and available filters respect matching theme, sale window, deadline and inventory
+  ---
+  duration_ms: 520.0374
+  type: 'test'
+  ...
+# Subtest: checkin status is restricted to staff and contains aggregate window counts only
+ok 31 - checkin status is restricted to staff and contains aggregate window counts only
+  ---
+  duration_ms: 660.5908
+  type: 'test'
+  ...
+# (node:2564) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: payment countdown follows server time with client skew -12 hours
+ok 32 - payment countdown follows server time with client skew -12 hours
+  ---
+  duration_ms: 1435.5394
+  type: 'test'
+  ...
+# Subtest: payment countdown follows server time with client skew 12 hours
+ok 33 - payment countdown follows server time with client skew 12 hours
+  ---
+  duration_ms: 653.1771
+  type: 'test'
+  ...
+1..33
+# tests 33
+# suites 0
+# pass 33
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 33816.6456

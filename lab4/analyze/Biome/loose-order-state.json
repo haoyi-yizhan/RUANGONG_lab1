@@ -1,0 +1,35 @@
+{
+  "summary": {
+    "changed": 0,
+    "unchanged": 1,
+    "matches": 0,
+    "duration": 5213600,
+    "errors": 1,
+    "warnings": 0,
+    "infos": 0,
+    "skipped": 0,
+    "suggestedFixesSkipped": 0,
+    "diagnosticsNotPrinted": 0,
+    "scannerDuration": 15098600
+  },
+  "diagnostics": [
+    {
+      "severity": "error",
+      "message": "Using == may be unsafe if you are relying on type coercion.",
+      "category": "lint/suspicious/noDoubleEquals",
+      "location": {
+        "path": ".tools\\biome-fixtures\\loose-order-state.js",
+        "start": {
+          "line": 2,
+          "column": 16
+        },
+        "end": {
+          "line": 2,
+          "column": 18
+        }
+      },
+      "advices": []
+    }
+  ],
+  "command": "lint"
+}

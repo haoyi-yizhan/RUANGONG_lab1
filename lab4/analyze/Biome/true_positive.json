@@ -1,0 +1,44 @@
+[
+  {
+    "id": "undeclared-inventory",
+    "CWE": "CWE-457",
+    "name": "lint/correctness/noUndeclaredVariables",
+    "File": "lab4/analyze/Biome/fixtures/undeclared-inventory.js.txt",
+    "Line": 2,
+    "At": "return capacity - occupiedSeats;",
+    "scope": "isolated deliberate fixture",
+    "toolMessage": "The occupiedSeats variable is undeclared.",
+    "evidence": "analyze/Biome/undeclared-inventory.json",
+    "runtimeAssertion": "assert.throws(() => context.remaining(1, 0), error => error.name === 'ReferenceError');",
+    "runtimeReplayPassed": true,
+    "adjudication": "余票计算把已声明occupied误写成occupiedSeats，真实执行抛ReferenceError。"
+  },
+  {
+    "id": "loose-order-state",
+    "CWE": "CWE-697",
+    "name": "lint/suspicious/noDoubleEquals",
+    "File": "lab4/analyze/Biome/fixtures/loose-order-state.js.txt",
+    "Line": 2,
+    "At": "return state == 1;",
+    "scope": "isolated deliberate fixture",
+    "toolMessage": "Using == may be unsafe if you are relying on type coercion.",
+    "evidence": "analyze/Biome/loose-order-state.json",
+    "runtimeAssertion": "assert.equal(context.isIssued(true), true); // boolean must not be an issued numeric state",
+    "runtimeReplayPassed": true,
+    "adjudication": "孤立状态判断实验中==让布尔true误判为数值状态1；实际执行确认类型混淆。不是当前项目使用数值状态的声明。"
+  },
+  {
+    "id": "duplicate-refund-key",
+    "CWE": "CWE-682",
+    "name": "lint/suspicious/noDuplicateObjectKeys",
+    "File": "lab4/analyze/Biome/fixtures/duplicate-refund-key.js.txt",
+    "Line": 2,
+    "At": "return { refundCents: paid, refundCents: 0 };",
+    "scope": "isolated deliberate fixture",
+    "toolMessage": "This property is later overwritten by an object member with the same name.",
+    "evidence": "analyze/Biome/duplicate-refund-key.json",
+    "runtimeAssertion": "assert.equal(context.quote(10000).refundCents, 0); // expected full refund 10000",
+    "runtimeReplayPassed": true,
+    "adjudication": "同一对象键重复，后一个0覆盖全退金额；真实执行退票报价变成0。"
+  }
+]

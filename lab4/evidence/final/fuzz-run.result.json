@@ -1,0 +1,12 @@
+{
+  "name": "fuzz-run",
+  "command": [
+    "node",
+    "scripts/fuzz.mjs"
+  ],
+  "started": "2026-12-07T02:50:47.425Z",
+  "finished": "2026-12-07T02:50:48.431Z",
+  "exitCode": 0,
+  "signal": null,
+  "error": null
+}
