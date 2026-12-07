@@ -1,0 +1,10 @@
+# Keep checked-out source consistent with Prettier's endOfLine: lf on Windows too.
+*.js text eol=lf
+*.mjs text eol=lf
+*.cjs text eol=lf
+*.json text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.py text eol=lf
